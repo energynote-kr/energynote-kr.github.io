@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">체르노빌 세슘-137이 1986년 대비 남은 비율 곡선(2016년 50%, 2026년 약 40%, 2086년 약 10%)과 2022년 4월 IAEA가 붉은 숲 참호 안팎에서 잰 선량을 연간으로 환산해 비교한 그림</title>
+  <rect x="0" y="0" width="720" height="530" fill="#f8faf9"/>
+
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#1f2937">체르노빌 사고 40년, 무엇이 얼마나 남았나</text>
+  <text x="20" y="54" font-size="12" fill="#6b7280">위: 반감기로 계산한 세슘-137 잔존 비율 · 아래: 2022년 4월 IAEA 측정값</text>
+
+  <!-- 패널 A: 세슘-137 잔존 곡선 -->
+  <text x="20" y="86" font-size="14" font-weight="700" fill="#1f2937">① 세슘-137이 남은 비율 (반감기 약 30년, 1986년 = 100%)</text>
+  <line x1="70" y1="175" x2="680" y2="175" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="70" y1="105" x2="70" y2="245" stroke="#6b7280" stroke-width="1"/>
+  <line x1="70" y1="245" x2="680" y2="245" stroke="#6b7280" stroke-width="1"/>
+  <text x="62" y="109" font-size="11" fill="#6b7280" text-anchor="end">100%</text>
+  <text x="62" y="179" font-size="11" fill="#6b7280" text-anchor="end">50%</text>
+  <text x="62" y="249" font-size="11" fill="#6b7280" text-anchor="end">0%</text>
+  <text x="70" y="262" font-size="11" fill="#6b7280" text-anchor="middle">1986</text>
+  <text x="253" y="262" font-size="11" fill="#6b7280" text-anchor="middle">2016</text>
+  <text x="314" y="262" font-size="11" fill="#6b7280" text-anchor="middle">2026</text>
+  <text x="497" y="262" font-size="11" fill="#6b7280" text-anchor="middle">2056</text>
+  <text x="680" y="262" font-size="11" fill="#6b7280" text-anchor="middle">2086</text>
+  <polyline fill="none" stroke="#0b6e4f" stroke-width="3" points="70,105 131,133.8 192,156.6 253.5,175 314,189.3 375,200.8 436,209.9 497,217.1 558,222.8 619,227.4 680,231"/>
+  <circle cx="253.5" cy="175" r="5" fill="#0b6e4f"/>
+  <text x="190" y="210" font-size="12" fill="#1f2937">2016년: 절반</text>
+  <circle cx="314" cy="189.3" r="7" fill="#f5a623"/>
+  <text x="330" y="160" font-size="13" font-weight="700" fill="#1f2937">2026년(사고 40년): 약 40% 남음</text>
+  <circle cx="680" cy="231" r="5" fill="#0b6e4f"/>
+  <text x="672" y="208" font-size="12" fill="#1f2937" text-anchor="end">2086년: 약 10%</text>
+  <text x="40" y="286" font-size="12" fill="#6b7280">· 요오드-131(반감기 약 8일)은 사고 뒤 첫 몇 주 사이 대부분 붕괴</text>
+  <text x="40" y="304" font-size="12" fill="#6b7280">· 스트론튬-90(반감기 28.8년)은 2026년 약 38% 남음(같은 방식 계산)</text>
+
+  <!-- 패널 B: 2022년 IAEA 측정값 -->
+  <text x="20" y="340" font-size="14" font-weight="700" fill="#1f2937">② 붉은 숲 참호 안팎 선량 (2022년 4월 IAEA, 연간 환산 mSv)</text>
+  <line x1="230" y1="350" x2="230" y2="462" stroke="#6b7280" stroke-width="1"/>
+
+  <text x="40" y="365" font-size="13" fill="#1f2937">빈 IAEA 본부(배경)</text>
+  <rect x="230" y="352" width="20" height="18" rx="3" fill="#0b6e4f"/>
+  <text x="258" y="366" font-size="13" font-weight="700" fill="#0b6e4f">1</text>
+
+  <text x="40" y="393" font-size="13" fill="#1f2937">참호 근처 도로</text>
+  <rect x="230" y="380" width="32" height="18" rx="3" fill="#0b6e4f"/>
+  <text x="270" y="394" font-size="13" font-weight="700" fill="#0b6e4f">1.6</text>
+
+  <text x="40" y="421" font-size="13" fill="#1f2937">붉은 숲 참호 안</text>
+  <rect x="230" y="408" width="130" height="18" rx="3" fill="#f5a623"/>
+  <text x="368" y="422" font-size="13" font-weight="700" fill="#1f2937">6.5 (시간당 약 0.74μSv)</text>
+
+  <text x="40" y="449" font-size="13" fill="#1f2937">종사자 한도(연평균)</text>
+  <rect x="230" y="436" width="400" height="18" rx="3" fill="#6b7280"/>
+  <text x="638" y="450" font-size="13" font-weight="700" fill="#6b7280">20</text>
+
+  <text x="40" y="482" font-size="12" fill="#1f2937">참고: 서울 평상시 공간선량률 0.10~0.15μSv/h · 흉부 엑스레이 1회 약 0.1mSv</text>
+
+  <text x="20" y="504" font-size="10.5" fill="#6b7280">자료: 잔존 비율은 핵종 반감기로 필자 계산 · 측정값은 IAEA 조사단(Reuters 2022.4.28 보도)</text>
+  <text x="20" y="519" font-size="10.5" fill="#6b7280">참호 안 시간당 값 = 연간 값 ÷ 8,760시간 · 수치 확인일 2026년 12월 1일 · 에너지노트</text>
+</svg>
