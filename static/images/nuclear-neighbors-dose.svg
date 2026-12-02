@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">원전 주변 주민의 연간 선량(월성 주민 체내 삼중수소 0.00008mSv, 2015년 보고서 기준 고리 부지 약 0.007mSv, 월성 부지 약 0.045mSv)을 흉부 엑스레이, 장거리 비행, 부지 선량기준 0.25mSv, 일반인 선량한도 1mSv, 한국인 연간 자연방사선 약 3mSv, 흉부 CT 약 7mSv와 로그 눈금으로 비교한 그림</title>
+  <rect x="0" y="0" width="720" height="520" fill="#f8faf9"/>
+
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#1f2937">원전 주변 주민 선량, 다른 방사선과 견주면</text>
+  <text x="20" y="54" font-size="12" fill="#6b7280">단위 mSv · 가로축은 로그 눈금(한 칸마다 10배)</text>
+
+  <!-- 범례 -->
+  <rect x="20" y="68" width="14" height="12" fill="#0b6e4f"/>
+  <text x="40" y="79" font-size="12" fill="#1f2937">원전 주변 주민 평가·측정값</text>
+  <rect x="220" y="68" width="14" height="12" fill="#f5a623"/>
+  <text x="240" y="79" font-size="12" fill="#1f2937">규제 기준</text>
+  <rect x="330" y="68" width="14" height="12" fill="#9ca3af"/>
+  <text x="350" y="79" font-size="12" fill="#1f2937">비교용 일상·의료 방사선</text>
+
+  <!-- 격자: x = 270 + (log10(v) + 5) * 68.333 -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="270" y1="96" x2="270" y2="440"/>
+    <line x1="338.3" y1="96" x2="338.3" y2="440"/>
+    <line x1="406.7" y1="96" x2="406.7" y2="440"/>
+    <line x1="475" y1="96" x2="475" y2="440"/>
+    <line x1="543.3" y1="96" x2="543.3" y2="440"/>
+    <line x1="611.7" y1="96" x2="611.7" y2="440"/>
+    <line x1="680" y1="96" x2="680" y2="440"/>
+  </g>
+  <line x1="270" y1="440" x2="680" y2="440" stroke="#6b7280" stroke-width="1"/>
+  <g font-size="11" fill="#6b7280" text-anchor="middle">
+    <text x="270" y="456">0.00001</text>
+    <text x="338.3" y="456">0.0001</text>
+    <text x="406.7" y="456">0.001</text>
+    <text x="475" y="456">0.01</text>
+    <text x="543.3" y="456">0.1</text>
+    <text x="611.7" y="456">1</text>
+    <text x="680" y="456">10</text>
+  </g>
+
+  <!-- 행 1: 월성 주민 체내 삼중수소 0.00008 -->
+  <text x="20" y="114" font-size="13" font-weight="700" fill="#1f2937">월성 주민 체내 삼중수소</text>
+  <text x="20" y="129" font-size="11" fill="#6b7280">소변 874명, 2021~22 · 0.00008</text>
+  <rect x="270" y="106" width="61.7" height="20" fill="#0b6e4f"/>
+
+  <!-- 행 2: 고리 부지 약 0.007 -->
+  <text x="20" y="152" font-size="13" font-weight="700" fill="#1f2937">고리 부지 주민 평가선량</text>
+  <text x="20" y="167" font-size="11" fill="#6b7280">2015년 보고서, 기준의 2.7% · 약 0.007</text>
+  <rect x="270" y="144" width="193.3" height="20" fill="#0b6e4f"/>
+
+  <!-- 행 3: 월성 부지 약 0.045 -->
+  <text x="20" y="190" font-size="13" font-weight="700" fill="#1f2937">월성 부지 주민 평가선량</text>
+  <text x="20" y="205" font-size="11" fill="#6b7280">2015년 보고서, 기준의 18% · 약 0.045</text>
+  <rect x="270" y="182" width="249.6" height="20" fill="#0b6e4f"/>
+
+  <!-- 행 4: 흉부 엑스레이 0.1 -->
+  <text x="20" y="228" font-size="13" font-weight="700" fill="#1f2937">흉부 엑스레이 1회</text>
+  <text x="20" y="243" font-size="11" fill="#6b7280">약 0.1</text>
+  <rect x="270" y="220" width="273.3" height="20" fill="#9ca3af"/>
+
+  <!-- 행 5: 서울–뉴욕 왕복 0.1~0.2 (가운데 0.15) -->
+  <text x="20" y="266" font-size="13" font-weight="700" fill="#1f2937">서울–뉴욕 왕복 비행</text>
+  <text x="20" y="281" font-size="11" fill="#6b7280">우주방사선 0.1~0.2</text>
+  <rect x="270" y="258" width="285.4" height="20" fill="#9ca3af"/>
+
+  <!-- 행 6: 부지 선량기준 0.25 -->
+  <text x="20" y="304" font-size="13" font-weight="700" fill="#1f2937">부지 선량기준(연간)</text>
+  <text x="20" y="319" font-size="11" fill="#6b7280">제한구역 경계 유효선량 0.25</text>
+  <rect x="270" y="296" width="300.5" height="20" fill="#f5a623"/>
+
+  <!-- 행 7: 일반인 선량한도 1 -->
+  <text x="20" y="342" font-size="13" font-weight="700" fill="#1f2937">일반인 선량한도(연간)</text>
+  <text x="20" y="357" font-size="11" fill="#6b7280">의료 피폭 제외 · 1</text>
+  <rect x="270" y="334" width="341.7" height="20" fill="#f5a623"/>
+
+  <!-- 행 8: 자연방사선 약 3 -->
+  <text x="20" y="380" font-size="13" font-weight="700" fill="#1f2937">한국인 연간 자연방사선</text>
+  <text x="20" y="395" font-size="11" fill="#6b7280">라돈 포함 · 약 3</text>
+  <rect x="270" y="372" width="374.3" height="20" fill="#9ca3af"/>
+
+  <!-- 행 9: 흉부 CT 약 7 -->
+  <text x="20" y="418" font-size="13" font-weight="700" fill="#1f2937">흉부 CT 1회</text>
+  <text x="20" y="433" font-size="11" fill="#6b7280">약 7</text>
+  <rect x="270" y="410" width="399.4" height="20" fill="#9ca3af"/>
+
+  <!-- 1 mSv 기준선 -->
+  <line x1="611.7" y1="96" x2="611.7" y2="440" stroke="#f5a623" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <text x="20" y="474" font-size="12" fill="#1f2937">· 고리·월성 값은 부지 기준 0.25mSv에 대한 비율을 필자가 mSv로 환산한 값입니다.</text>
+  <text x="20" y="490" font-size="10" fill="#6b7280">자료: KINS 원자력이용시설 주변 방사선환경 조사 및 평가보고서(2015년, 서울대 원자력위키 정리)</text>
+  <text x="20" y="503" font-size="10" fill="#6b7280">환경부 월성원전 주변 주민 건강영향조사(2023.5 발표) · 원안위 고시 「방사선방호 등에 관한 기준」</text>
+  <text x="20" y="516" font-size="10" fill="#6b7280">의료·비행·자연방사선은 에너지노트 공통 기준값 · 2026년 12월 2일 확인</text>
+</svg>
