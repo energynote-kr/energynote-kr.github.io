@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 515" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">골밀도 검사 장비별 유효선량(중심골 DXA 펜슬빔·팬빔, 말단골 DXA·pQCT, 척추 2D QCT, 3D QCT)을 자연방사선 하루치, 서울-나고야 왕복 비행, 흉부 엑스레이, 한국 자연방사선 1년과 로그 눈금으로 비교한 그림</title>
+  <rect x="0" y="0" width="720" height="515" fill="#f8faf9"/>
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#1f2937">골밀도 검사 방사선량, 장비별로 비교하면</text>
+  <text x="20" y="54" font-size="12" fill="#6b7280">가로축은 로그 눈금이라 한 칸마다 10배입니다. 막대는 보고된 범위, 점은 대표값(성인)입니다.</text>
+
+  <!-- 세로 눈금선: x = 220 + 92*(log10(mSv)+4) -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="220" y1="68" x2="220" y2="394"/>
+    <line x1="312" y1="68" x2="312" y2="394"/>
+    <line x1="404" y1="68" x2="404" y2="394"/>
+    <line x1="496" y1="68" x2="496" y2="394"/>
+    <line x1="588" y1="68" x2="588" y2="394"/>
+    <line x1="680" y1="68" x2="680" y2="394"/>
+  </g>
+
+  <!-- 1. 중심골 DXA 펜슬빔 0.001 -->
+  <text x="20" y="86" font-size="13" font-weight="700" fill="#1f2937">중심골 DXA</text>
+  <text x="20" y="102" font-size="11" fill="#6b7280">펜슬빔, 척추+대퇴</text>
+  <circle cx="312" cy="82" r="7" fill="#0b6e4f" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="326" y="87" font-size="12" font-weight="700" fill="#0b6e4f">약 0.001</text>
+
+  <!-- 2. 중심골 DXA 팬빔 0.009~0.013 -->
+  <text x="20" y="122" font-size="13" font-weight="700" fill="#1f2937">중심골 DXA</text>
+  <text x="20" y="138" font-size="11" fill="#6b7280">팬빔, 성인 척추·고관절</text>
+  <rect x="400" y="111" width="15" height="13" rx="4" fill="#0b6e4f" opacity="0.85"/>
+  <text x="424" y="122" font-size="12" font-weight="700" fill="#0b6e4f">약 0.009~0.013</text>
+
+  <!-- 3. 말단골 DXA·pQCT < 0.01 -->
+  <text x="20" y="158" font-size="13" font-weight="700" fill="#1f2937">말단골 DXA·pQCT</text>
+  <text x="20" y="174" font-size="11" fill="#6b7280">손목·정강이 등 팔다리 끝</text>
+  <rect x="220" y="147" width="184" height="13" rx="4" fill="#0b6e4f" opacity="0.3"/>
+  <text x="414" y="158" font-size="12" font-weight="700" fill="#0b6e4f">0.01 미만</text>
+
+  <!-- 4. 척추 QCT 2D 0.06~0.3 -->
+  <text x="20" y="194" font-size="13" font-weight="700" fill="#1f2937">척추 QCT(2D)</text>
+  <text x="20" y="210" font-size="11" fill="#6b7280">CT 단면 촬영</text>
+  <rect x="476" y="183" width="64" height="13" rx="4" fill="#f5a623"/>
+  <text x="550" y="194" font-size="12" font-weight="700" fill="#b45309">약 0.06~0.3</text>
+
+  <!-- 5. 3D QCT 1.5~3 -->
+  <text x="20" y="230" font-size="13" font-weight="700" fill="#1f2937">척추·고관절 QCT(3D)</text>
+  <text x="20" y="246" font-size="11" fill="#6b7280">다중검출 CT 부피 촬영</text>
+  <rect x="604" y="219" width="28" height="13" rx="4" fill="#f5a623"/>
+  <text x="594" y="230" font-size="12" font-weight="700" fill="#b45309" text-anchor="end">약 1.5~3</text>
+
+  <!-- 구분선 -->
+  <line x1="20" y1="256" x2="700" y2="256" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="20" y="274" font-size="12" font-weight="700" fill="#6b7280">비교 기준</text>
+
+  <!-- 6. 자연방사선 하루치 0.008 -->
+  <text x="20" y="298" font-size="13" fill="#1f2937">자연방사선 하루치</text>
+  <circle cx="395" cy="294" r="6" fill="#6b7280"/>
+  <text x="408" y="299" font-size="12" font-weight="700" fill="#374151">약 0.008</text>
+
+  <!-- 7. 서울-나고야 왕복 0.01 -->
+  <text x="20" y="328" font-size="13" fill="#1f2937">서울-나고야 왕복 비행</text>
+  <circle cx="404" cy="324" r="6" fill="#6b7280"/>
+  <text x="417" y="329" font-size="12" font-weight="700" fill="#374151">약 0.01</text>
+
+  <!-- 8. 흉부 엑스레이 0.1 -->
+  <text x="20" y="358" font-size="13" fill="#1f2937">흉부 엑스레이 1장</text>
+  <circle cx="496" cy="354" r="6" fill="#6b7280"/>
+  <text x="509" y="359" font-size="12" font-weight="700" fill="#374151">약 0.1</text>
+
+  <!-- 9. 한국 자연방사선 1년 3 -->
+  <text x="20" y="388" font-size="13" fill="#1f2937">한국 자연방사선 1년</text>
+  <circle cx="632" cy="384" r="6" fill="#6b7280"/>
+  <text x="620" y="389" font-size="12" font-weight="700" fill="#374151" text-anchor="end">약 3</text>
+
+  <!-- 축 -->
+  <line x1="220" y1="400" x2="680" y2="400" stroke="#6b7280" stroke-width="1"/>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="220" y="417">0.0001</text>
+    <text x="312" y="417">0.001</text>
+    <text x="404" y="417">0.01</text>
+    <text x="496" y="417">0.1</text>
+    <text x="588" y="417">1</text>
+    <text x="680" y="417">10</text>
+  </g>
+  <text x="450" y="436" font-size="12" fill="#6b7280" text-anchor="middle">유효선량(mSv, 로그 눈금: 눈금 한 칸마다 10배)</text>
+
+  <!-- 출처 -->
+  <text x="20" y="458" font-size="10.5" fill="#6b7280">출처: 장비별 선량 Damilakis 외, European Radiology 20(11)(2010)</text>
+  <text x="20" y="473" font-size="10.5" fill="#6b7280">DXA 0.001·흉부 X선 0.1: RadiologyInfo(ACR·RSNA, 2025.4 검토). 나머지 비교값은 이 사이트 기준값</text>
+  <text x="20" y="488" font-size="10.5" fill="#6b7280">(서울-나고야 왕복 약 0.01, 한국 자연방사선 연 약 3mSv, 하루치는 3÷365로 어림).</text>
+  <text x="20" y="503" font-size="10.5" fill="#6b7280">2026년 12월 기준. 실제 선량은 장비 방식·측정 부위·체격에 따라 다릅니다.</text>
+</svg>
