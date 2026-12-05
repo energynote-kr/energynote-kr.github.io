@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">원전 건설 기간과 kW당 건설비 비교: 첫 콘크리트부터 상업운전까지 걸린 햇수 막대와, 기준이 서로 다른 kW당 건설비 여섯 가지</title>
+  <style>
+    .ttl { font-size: 18px; font-weight: 800; fill: #1f2937; }
+    .sub { font-size: 12px; fill: #6b7280; }
+    .h { font-size: 14px; font-weight: 800; fill: #1f2937; }
+    .lab { font-size: 12.5px; fill: #1f2937; }
+    .val { font-size: 12px; font-weight: 700; fill: #1f2937; }
+    .tick { font-size: 11px; fill: #6b7280; }
+    .c1 { font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .c2 { font-size: 11px; fill: #6b7280; }
+    .src { font-size: 10px; fill: #6b7280; }
+  </style>
+  <rect x="0" y="0" width="720" height="516" fill="#f8faf9"/>
+
+  <text x="20" y="28" class="ttl">원전 건설 기간과 kW당 건설비, 어떻게 비교할까</text>
+  <text x="20" y="50" class="sub">막대: 첫 콘크리트부터 상업운전까지 걸린 햇수(같은 기준) · 2026년 12월 5일 확인</text>
+
+  <text x="20" y="74" class="h">원전 건설 기간(년)</text>
+
+  <!-- grid -->
+  <line x1="200" y1="82" x2="200" y2="282" stroke="#c9cfd3" stroke-width="1"/>
+  <line x1="305" y1="82" x2="305" y2="282" stroke="#e2e6e9" stroke-width="1"/>
+  <line x1="410" y1="82" x2="410" y2="282" stroke="#e2e6e9" stroke-width="1"/>
+  <line x1="515" y1="82" x2="515" y2="282" stroke="#e2e6e9" stroke-width="1"/>
+  <text x="200" y="296" class="tick" text-anchor="middle">0</text>
+  <text x="305" y="296" class="tick" text-anchor="middle">5년</text>
+  <text x="410" y="296" class="tick" text-anchor="middle">10년</text>
+  <text x="515" y="296" class="tick" text-anchor="middle">15년</text>
+
+  <!-- Korea-built units -->
+  <text x="20" y="98" class="lab">신고리 1호기(OPR1000)</text>
+  <rect x="200" y="86" width="99" height="15" rx="3" fill="#0b6e4f"/>
+  <text x="305" y="98" class="val">4.7년</text>
+
+  <text x="20" y="120" class="lab">새울 1호기</text>
+  <rect x="200" y="108" width="172" height="15" rx="3" fill="#0b6e4f"/>
+  <text x="378" y="120" class="val">8.2년</text>
+
+  <text x="20" y="142" class="lab">신한울 1호기</text>
+  <rect x="200" y="130" width="218" height="15" rx="3" fill="#0b6e4f"/>
+  <text x="424" y="142" class="val">10.4년</text>
+
+  <text x="20" y="164" class="lab">바라카 1호기(UAE)</text>
+  <rect x="200" y="152" width="183" height="15" rx="3" fill="#0b6e4f"/>
+  <text x="389" y="164" class="val">8.7년</text>
+
+  <text x="20" y="186" class="lab">새울 3호기</text>
+  <rect x="200" y="174" width="204" height="15" rx="3" fill="#f5a623"/>
+  <text x="410" y="186" class="val">9.7년째, 상업운전 미확인</text>
+
+  <text x="20" y="208" class="lab">신한울 3호기</text>
+  <rect x="200" y="196" width="147" height="15" rx="3" fill="#ffffff" stroke="#f5a623" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="353" y="208" class="val">계획 7년(2032년 목표)</text>
+
+  <line x1="20" y1="218" x2="700" y2="218" stroke="#c9cfd3" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Western units -->
+  <text x="20" y="230" class="lab">보글 3호기(미국)</text>
+  <rect x="200" y="218" width="218" height="15" rx="3" fill="#6b7280"/>
+  <text x="424" y="230" class="val">10.4년</text>
+
+  <text x="20" y="252" class="lab">플라망빌 3호기(프랑스)</text>
+  <rect x="200" y="240" width="357" height="15" rx="3" fill="#6b7280"/>
+  <text x="563" y="252" class="val">17.0년(계통연결까지)</text>
+
+  <text x="20" y="274" class="lab">힝클리포인트C 1호기(영국)</text>
+  <rect x="200" y="262" width="242" height="15" rx="3" fill="#ffffff" stroke="#f5a623" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="448" y="274" class="val">약 11~12년(2030년 목표)</text>
+
+  <!-- legend -->
+  <rect x="20" y="304" width="12" height="12" rx="2" fill="#0b6e4f"/>
+  <text x="38" y="314" class="tick" font-size="12">한국 팀이 지은 호기</text>
+  <rect x="170" y="304" width="12" height="12" rx="2" fill="#6b7280"/>
+  <text x="188" y="314" class="tick" font-size="12">미국·프랑스 호기</text>
+  <rect x="310" y="304" width="12" height="12" rx="2" fill="#f5a623"/>
+  <text x="328" y="314" class="tick" font-size="12">진행 중</text>
+  <rect x="390" y="304" width="12" height="12" rx="2" fill="#ffffff" stroke="#f5a623" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="408" y="314" class="tick" font-size="12">사업자 목표 시점(미완)</text>
+
+  <!-- cost cards -->
+  <text x="20" y="344" class="h">kW당 건설비: 기준이 달라 한 축에 놓지 않았습니다</text>
+
+  <rect x="20" y="354" width="335" height="34" rx="6" fill="#e3f2ec"/>
+  <text x="30" y="368" class="c1">신한울 3·4 · kW당 약 440만 원</text>
+  <text x="30" y="382" class="c2">보도된 총사업비 12.3조 원(2026.5), 계획치</text>
+
+  <rect x="365" y="354" width="335" height="34" rx="6" fill="#e3f2ec"/>
+  <text x="375" y="368" class="c1">두코바니 5·6 · kW당 약 8,900달러</text>
+  <text x="375" y="382" class="c2">2025년 계약가, 1,050MW 2기, 연료 공급은 별도</text>
+
+  <rect x="20" y="392" width="335" height="34" rx="6" fill="#eef0f2"/>
+  <text x="30" y="406" class="c1">보글 3·4 · kW당 약 1만 5,700달러</text>
+  <text x="30" y="420" class="c2">금융비용 포함 총액(약 350억 달러, AP 집계)</text>
+
+  <rect x="365" y="392" width="335" height="34" rx="6" fill="#eef0f2"/>
+  <text x="375" y="406" class="c1">플라망빌 3 · kW당 약 1만 4천 유로</text>
+  <text x="375" y="420" class="c2">프랑스 감사원 재계산, 2023년 유로, 금융비용 포함</text>
+
+  <rect x="20" y="430" width="335" height="34" rx="6" fill="#eef0f2"/>
+  <text x="30" y="444" class="c1">힝클리포인트C · kW당 약 1만 700파운드</text>
+  <text x="30" y="458" class="c2">EDF 추정(2026.2), 2015년 파운드, 이자 제외</text>
+
+  <rect x="365" y="430" width="335" height="34" rx="6" fill="#fff4e0"/>
+  <text x="375" y="444" class="c1">참고: 한국 N번째 호기 2,487달러/kWe</text>
+  <text x="375" y="458" class="c2">NEA·EPRI 2025년판 오버나이트 추정(WNA 정리)</text>
+
+  <text x="20" y="480" class="src">건설 기간: 원자로 건물 첫 콘크리트(IAEA PRIS 착공 기준)부터 상업운전까지. 플라망빌은 첫 계통연결까지.</text>
+  <text x="20" y="494" class="src">새울 3호기는 확인일(12월 5일)까지의 햇수(상업운전 미확인), 신한울 3호기·힝클리포인트C 1호기는 사업자 목표 시점.</text>
+  <text x="20" y="508" class="src">출처: WNA, World Nuclear News, POWER, EDF, AP, 프랑스 감사원(2025.1), ČT24. kW당 값은 필자 계산(대략).</text>
+</svg>
