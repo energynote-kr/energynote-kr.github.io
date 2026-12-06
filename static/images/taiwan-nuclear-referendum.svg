@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">대만 원전 국민투표 두 번의 결과와 마안산 원전 재가동까지의 시간표</title>
+  <rect x="0" y="0" width="720" height="520" fill="#f8faf9"/>
+  <text x="24" y="34" font-size="19" font-weight="700" fill="#1f2937">대만 원전 국민투표와 마안산 재가동까지의 길</text>
+  <text x="24" y="56" font-size="12" fill="#6b7280">2026년 12월 6일 기준 · 표 수는 만 표 단위 반올림</text>
+
+  <!-- Section 1: votes -->
+  <text x="24" y="90" font-size="14" font-weight="700" fill="#0b6e4f">① 찬성표 vs 통과 문턱(유권자의 1/4)</text>
+
+  <!-- threshold line at 5.0M: x = 170 + 5.0*60 = 470 -->
+  <line x1="470" y1="112" x2="470" y2="226" stroke="#f5a623" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="470" y="108" font-size="12" font-weight="700" fill="#b7791f" text-anchor="middle">문턱 약 500만 표</text>
+
+  <!-- Row A: 2025.8.23 -->
+  <text x="158" y="134" font-size="13" font-weight="700" fill="#1f2937" text-anchor="end">2025.8.23</text>
+  <text x="158" y="150" font-size="12" fill="#6b7280" text-anchor="end">마안산 계속운전</text>
+  <rect x="170" y="119" width="260" height="20" fill="#5fa98c"/>
+  <text x="180" y="134" font-size="12" style="fill:#fff">찬성 434만</text>
+  <rect x="170" y="142" width="91" height="14" fill="#9ca3af"/>
+  <text x="268" y="153" font-size="11" fill="#6b7280">반대 151만</text>
+  <text x="480" y="134" font-size="12" font-weight="700" fill="#b7791f">문턱 미달 → 불성립</text>
+
+  <!-- Row B: 2026.11.28 -->
+  <text x="158" y="192" font-size="13" font-weight="700" fill="#1f2937" text-anchor="end">2026.11.28</text>
+  <text x="158" y="208" font-size="12" fill="#6b7280" text-anchor="end">비핵가원 폐기</text>
+  <rect x="170" y="177" width="446" height="20" fill="#0b6e4f"/>
+  <text x="180" y="192" font-size="12" style="fill:#fff">찬성 743만 (유권자의 37.17%)</text>
+  <rect x="170" y="200" width="273" height="14" fill="#9ca3af"/>
+  <text x="480" y="211" font-size="11" fill="#6b7280">반대 456만</text>
+  <text x="626" y="192" font-size="13" font-weight="700" fill="#0b6e4f">통과</text>
+
+  <!-- Section 2: timeline -->
+  <text x="24" y="262" font-size="14" font-weight="700" fill="#0b6e4f">② 마안산 원전 재가동 시간표(간격은 시간 비례 아님)</text>
+
+  <line x1="40" y1="345" x2="540" y2="345" stroke="#6b7280" stroke-width="2"/>
+  <line x1="540" y1="345" x2="700" y2="345" stroke="#f5a623" stroke-width="4" stroke-dasharray="8 5"/>
+
+  <!-- a 2024.7.27 above -->
+  <line x1="60" y1="330" x2="60" y2="345" stroke="#6b7280"/>
+  <circle cx="60" cy="345" r="6" fill="#6b7280"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="60" y="290" font-weight="700">2024.7.27</text>
+    <text x="60" y="306">1호기</text>
+    <text x="60" y="322">허가 만료</text>
+  </g>
+
+  <!-- b 2025.5.13 below -->
+  <line x1="140" y1="345" x2="140" y2="360" stroke="#0b6e4f"/>
+  <circle cx="140" cy="345" r="6" fill="#0b6e4f"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="140" y="376" font-weight="700">2025.5.13</text>
+    <text x="140" y="392">원자로법 개정</text>
+    <text x="140" y="408">최대 20년 갱신</text>
+  </g>
+
+  <!-- c 2025.5.17 above -->
+  <line x1="220" y1="330" x2="220" y2="345" stroke="#6b7280"/>
+  <circle cx="220" cy="345" r="6" fill="#6b7280"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="220" y="290" font-weight="700">2025.5.17</text>
+    <text x="220" y="306">2호기 정지</text>
+    <text x="220" y="322">원전 0기</text>
+  </g>
+
+  <!-- d 2025.8.23 below -->
+  <line x1="300" y1="345" x2="300" y2="360" stroke="#6b7280"/>
+  <circle cx="300" cy="345" r="6" fill="#6b7280"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="300" y="376" font-weight="700">2025.8.23</text>
+    <text x="300" y="392">국민투표</text>
+    <text x="300" y="408">문턱 미달</text>
+  </g>
+
+  <!-- e 2026.3.27 above -->
+  <line x1="380" y1="330" x2="380" y2="345" stroke="#0b6e4f"/>
+  <circle cx="380" cy="345" r="6" fill="#0b6e4f"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="380" y="290" font-weight="700">2026.3.27</text>
+    <text x="380" y="306">운영허가</text>
+    <text x="380" y="322">갱신 신청</text>
+  </g>
+
+  <!-- f 2026.9.24 below -->
+  <line x1="460" y1="345" x2="460" y2="360" stroke="#0b6e4f"/>
+  <circle cx="460" cy="345" r="6" fill="#0b6e4f"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="460" y="376" font-weight="700">2026.9.24</text>
+    <text x="460" y="392">재운전 계획</text>
+    <text x="460" y="408">심사 완료</text>
+  </g>
+
+  <!-- g 2026.11.28 above -->
+  <line x1="540" y1="330" x2="540" y2="345" stroke="#f5a623"/>
+  <circle cx="540" cy="345" r="7" fill="#f5a623"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="540" y="290" font-weight="700" fill="#b7791f">2026.11.28</text>
+    <text x="540" y="306">국민투표 통과</text>
+    <text x="540" y="322">(12.4 공고)</text>
+  </g>
+
+  <!-- h next -->
+  <circle cx="650" cy="345" r="6" fill="#fff" stroke="#f5a623" stroke-width="2"/>
+  <g text-anchor="middle" font-size="12" fill="#1f2937">
+    <text x="650" y="306" font-weight="700" fill="#b7791f">다음 단계</text>
+    <text x="650" y="322">자체 안전점검</text>
+    <text x="640" y="376" font-weight="700" fill="#b7791f">최빠르면</text>
+    <text x="640" y="392" font-weight="700" fill="#b7791f">2028년</text>
+  </g>
+
+  <!-- next steps box -->
+  <rect x="24" y="426" width="672" height="62" rx="6" fill="#fff" stroke="#f5a623" stroke-width="1.5"/>
+  <g font-size="12" fill="#1f2937">
+    <text x="38" y="446"><tspan font-weight="700">남은 절차</tspan>: 대만전력 자체 안전점검(18~24개월 예상) → 노화·방사선·내진 평가와</text>
+    <text x="38" y="463">이행 결과 보고서 제출 → 대만 원안위 심사·현장 확인 → 새 운영허가 → 발전 재개</text>
+    <text x="38" y="480" fill="#6b7280">2028년은 경제부 장관이 '모든 절차가 가장 순조로울 때'로 언급한 시점이며 공식 일정이 아님</text>
+  </g>
+
+  <g font-size="10.5" fill="#6b7280">
+    <text x="24" y="502">자료: 대만 중앙선거위원회(CNA 2026.12.4), WNN(2025.8.26, 2026.3.27), 대만 원안위(2026.9.24),</text>
+    <text x="24" y="514">Taipei Times(2026.11.29), TVBS(2025.5.13, 2026.11.30). 막대 길이는 표 수에 비례.</text>
+  </g>
+</svg>
