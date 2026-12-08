@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">패듀카 레이저 농축시설의 흐름: DOE 부지의 열화우라늄 꼬리(약 0.25%)를 1단계에서 천연 수준(0.7%)으로 재농축하고, 2단계에서 최대 8% 저농축 우라늄으로 만든 뒤 핵연료 공장으로 보내는 과정과 원심분리·레이저 방식의 원리 비교</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="470" fill="#f8faf9"/>
+
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#1f2937">패듀카 레이저 농축시설: 열화우라늄을 두 번 거른다</text>
+  <text x="20" y="54" font-size="12" fill="#6b7280">숫자는 우라늄-235 비율(무게 %) · 허가 신청 기준 설계 흐름</text>
+
+  <!-- 흐름 상자 -->
+  <rect x="20" y="74" width="150" height="74" rx="8" fill="#6b7280"/>
+  <text x="95" y="100" font-size="13" font-weight="800" text-anchor="middle" style="fill:#fff">DOE 부지의</text>
+  <text x="95" y="118" font-size="13" font-weight="800" text-anchor="middle" style="fill:#fff">열화우라늄 꼬리</text>
+  <text x="95" y="138" font-size="13" text-anchor="middle" style="fill:#fff">약 0.25%</text>
+
+  <line x1="172" y1="111" x2="198" y2="111" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <rect x="200" y="74" width="145" height="74" rx="8" fill="#e3f2ec" stroke="#0b6e4f" stroke-width="1.5"/>
+  <text x="272" y="100" font-size="13" font-weight="800" text-anchor="middle" fill="#0b6e4f">1단계 홀</text>
+  <text x="272" y="118" font-size="13" text-anchor="middle" fill="#1f2937">레이저로 재농축</text>
+  <text x="272" y="138" font-size="12" text-anchor="middle" fill="#6b7280">꼬리 → 천연 수준</text>
+
+  <line x1="347" y1="111" x2="373" y2="111" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <rect x="375" y="74" width="145" height="74" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="447" y="100" font-size="13" font-weight="800" text-anchor="middle" fill="#1f2937">천연 등급 UF6</text>
+  <text x="447" y="118" font-size="13" text-anchor="middle" fill="#1f2937">0.7%</text>
+  <text x="447" y="138" font-size="12" text-anchor="middle" fill="#6b7280">연 최대 2,000톤U</text>
+
+  <line x1="522" y1="111" x2="548" y2="111" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <rect x="550" y="74" width="150" height="74" rx="8" fill="#0b6e4f"/>
+  <text x="625" y="100" font-size="13" font-weight="800" text-anchor="middle" style="fill:#fff">2단계 홀</text>
+  <text x="625" y="118" font-size="13" text-anchor="middle" style="fill:#fff">저농축 우라늄</text>
+  <text x="625" y="138" font-size="13" font-weight="800" text-anchor="middle" style="fill:#fff">최대 8%</text>
+
+  <!-- 아래 화살표 -->
+  <line x1="95" y1="150" x2="95" y2="174" stroke="#6b7280" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="272" y1="150" x2="272" y2="174" stroke="#6b7280" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="447" y1="150" x2="447" y2="174" stroke="#6b7280" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="625" y1="150" x2="625" y2="174" stroke="#6b7280" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- 보조 상자 -->
+  <rect x="20" y="176" width="150" height="66" rx="6" fill="#ffffff" stroke="#6b7280"/>
+  <text x="95" y="200" font-size="12" text-anchor="middle" fill="#1f2937">패듀카·포츠머스에</text>
+  <text x="95" y="220" font-size="12" text-anchor="middle" fill="#6b7280">실린더 약 6만5천 개</text>
+
+  <rect x="200" y="176" width="145" height="66" rx="6" fill="#ffffff" stroke="#0b6e4f"/>
+  <text x="272" y="200" font-size="12" text-anchor="middle" fill="#1f2937">한 번 더 빠진 꼬리는</text>
+  <text x="272" y="220" font-size="12" text-anchor="middle" fill="#6b7280">DOE 부지로 반환</text>
+
+  <rect x="375" y="176" width="145" height="66" rx="6" fill="#ffffff" stroke="#6b7280"/>
+  <text x="447" y="200" font-size="12" text-anchor="middle" fill="#1f2937">광산 대신</text>
+  <text x="447" y="220" font-size="12" text-anchor="middle" fill="#6b7280">재고에서 얻는 원료</text>
+
+  <rect x="550" y="176" width="150" height="66" rx="6" fill="#ffffff" stroke="#0b6e4f"/>
+  <text x="625" y="198" font-size="12" text-anchor="middle" fill="#1f2937">제품: 핵연료 공장으로</text>
+  <text x="625" y="216" font-size="12" text-anchor="middle" fill="#6b7280">새 꼬리 UF6</text>
+  <text x="625" y="233" font-size="12" text-anchor="middle" fill="#6b7280">연 약 1만6천 톤</text>
+
+  <!-- 원리 비교 -->
+  <text x="20" y="276" font-size="14" font-weight="800" fill="#1f2937">무엇으로 동위원소를 가르나</text>
+
+  <rect x="20" y="288" width="335" height="104" rx="8" fill="#ffffff" stroke="#6b7280"/>
+  <text x="36" y="312" font-size="13.5" font-weight="800" fill="#1f2937">원심분리 (현재 상업 주류)</text>
+  <text x="36" y="336" font-size="12.5" fill="#1f2937">· 질량 차이: 무거운 U-238 쪽이 바깥으로</text>
+  <text x="36" y="358" font-size="12.5" fill="#1f2937">· 한 대의 효과가 작아 수많은 기계를</text>
+  <text x="48" y="378" font-size="12.5" fill="#1f2937">캐스케이드로 이어 붙임</text>
+
+  <rect x="365" y="288" width="335" height="104" rx="8" fill="#e3f2ec" stroke="#0b6e4f"/>
+  <text x="381" y="312" font-size="13.5" font-weight="800" fill="#0b6e4f">레이저 들뜸 (SILEX)</text>
+  <text x="381" y="336" font-size="12.5" fill="#1f2937">· 에너지 준위 차이: 맞춘 파장의 빛을</text>
+  <text x="393" y="356" font-size="12.5" fill="#1f2937">U-235 쪽만 흡수하도록 조준</text>
+  <text x="381" y="378" font-size="12.5" fill="#1f2937">· 세부 공정은 비공개·기밀 정보</text>
+
+  <text x="20" y="420" font-size="10.5" fill="#6b7280">출처: 미국 NRC 「GLE 패듀카 레이저 농축시설 최종 환경영향평가서」(2026.10, ML26286A042),</text>
+  <text x="20" y="436" font-size="10.5" fill="#6b7280">미국 에너지부(DOE) 2016.11.10 발표 · 실린더 수는 패듀카·포츠머스 합계 · 기준 2026년 12월 8일</text>
+</svg>
