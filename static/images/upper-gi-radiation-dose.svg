@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 492" role="img" aria-labelledby="t">
+  <title id="t">위장조영검사(바륨 검사) 1회 유효선량 약 3~6mSv를 자연방사선 하루치, 흉부 X선, 한국 자연방사선 1년, 복부·골반 CT와 로그 눈금으로 비교한 그림</title>
+  <rect x="0" y="0" width="720" height="492" fill="#f8faf9"/>
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" fill="#1f2937">
+    <text x="24" y="36" font-size="19" font-weight="700">위장조영검사 방사선, 다른 검사와 비교하면</text>
+    <text x="24" y="60" font-size="13" fill="#6b7280">성인 1회 유효선량(mSv) · 가로축은 로그 눈금(한 칸마다 10배, 막대 시작점 0.001은 임의)</text>
+
+    <!-- grid lines -->
+    <g stroke="#d1d5db" stroke-width="1">
+      <line x1="240" y1="82" x2="240" y2="372"/>
+      <line x1="320" y1="82" x2="320" y2="372" stroke-dasharray="3 3"/>
+      <line x1="400" y1="82" x2="400" y2="372" stroke-dasharray="3 3"/>
+      <line x1="480" y1="82" x2="480" y2="372" stroke-dasharray="3 3"/>
+      <line x1="560" y1="82" x2="560" y2="372" stroke-dasharray="3 3"/>
+      <line x1="640" y1="82" x2="640" y2="372" stroke-dasharray="3 3"/>
+    </g>
+    <line x1="240" y1="372" x2="640" y2="372" stroke="#6b7280" stroke-width="1.2"/>
+    <g font-size="12" fill="#6b7280" text-anchor="middle">
+      <text x="240" y="390">0.001</text>
+      <text x="320" y="390">0.01</text>
+      <text x="400" y="390">0.1</text>
+      <text x="480" y="390">1</text>
+      <text x="560" y="390">10</text>
+      <text x="640" y="390">100</text>
+    </g>
+
+    <!-- row 1: natural daily 0.008 -->
+    <text x="230" y="103" font-size="14" text-anchor="end">자연방사선 하루치</text>
+    <rect x="240" y="88" width="72" height="24" fill="#0b6e4f"/>
+    <text x="325" y="105" font-size="13">약 0.008</text>
+
+    <!-- row 2: chest x-ray 0.1 -->
+    <text x="230" y="151" font-size="14" text-anchor="end">흉부 X선 1장</text>
+    <rect x="240" y="136" width="160" height="24" fill="#6b7280"/>
+    <text x="408" y="153" font-size="13">0.1</text>
+
+    <!-- row 3: UGI UK 3 -->
+    <text x="230" y="193" font-size="14" text-anchor="end" font-weight="700">위장조영(바륨밀)</text>
+    <text x="230" y="209" font-size="12" text-anchor="end" fill="#6b7280">영국 정부 안내</text>
+    <rect x="240" y="184" width="278" height="24" fill="#f5a623"/>
+    <text x="526" y="201" font-size="13" font-weight="700">3</text>
+
+    <!-- row 4: Korea natural annual 3 -->
+    <text x="230" y="247" font-size="14" text-anchor="end">한국 자연방사선 1년</text>
+    <rect x="240" y="232" width="278" height="24" fill="#0b6e4f"/>
+    <text x="526" y="249" font-size="13">약 3</text>
+
+    <!-- row 5: UGI RadiologyInfo 6 -->
+    <text x="230" y="289" font-size="14" text-anchor="end" font-weight="700">위장조영(Upper GI)</text>
+    <text x="230" y="305" font-size="12" text-anchor="end" fill="#6b7280">미국 RadiologyInfo</text>
+    <rect x="240" y="280" width="302" height="24" fill="#f5a623"/>
+    <text x="550" y="297" font-size="13" font-weight="700">6</text>
+
+    <!-- row 6: abdomen-pelvis CT 8-10 -->
+    <text x="230" y="343" font-size="14" text-anchor="end">복부·골반 CT</text>
+    <rect x="240" y="328" width="316" height="24" fill="#6b7280"/>
+    <text x="564" y="345" font-size="13">약 9 (8~10)</text>
+
+    <text x="24" y="418" font-size="13" fill="#1f2937">위내시경은 X선을 쓰지 않아 막대가 없습니다.</text>
+    <text x="24" y="437" font-size="13" fill="#1f2937">위장조영 값은 투시 시간·촬영 장수에 따라 사람마다 크게 달라집니다.</text>
+    <text x="24" y="461" font-size="10.5" fill="#6b7280">자료: RadiologyInfo(ACR·RSNA) Radiation Dose(2025.4 검토), 영국 gov.uk Patient dose information(2026.9 갱신)</text>
+    <text x="24" y="476" font-size="10.5" fill="#6b7280">흉부 X선·복부·골반 CT·자연방사선 연 3mSv는 에너지노트 기준값, 하루치는 3mSv÷365 필자 계산. 수치 기준일 2026-12-09.</text>
+  </g>
+</svg>
