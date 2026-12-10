@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">2026년 11월 말 설비용량과 2027년 1월 셋째 주 공급능력·수요·예비력 전망의 관계와, 예비력을 비상단계 기준과 비교한 막대그림</title>
+  <rect x="0" y="0" width="720" height="500" fill="#f8faf9"/>
+
+  <text x="20" y="30" font-size="17" font-weight="800" fill="#1f2937">공급능력 − 수요 = 예비력</text>
+  <text x="20" y="50" font-size="12" fill="#6b7280">2027년 1월 셋째 주 정부 전망(설비용량은 2026년 11월 말) · 단위 GW · 막대는 모두 0에서 시작</text>
+
+  <!-- 위 패널: 3px/GW, 0점 x=170 -->
+  <text x="20" y="88" font-size="13" font-weight="700" fill="#1f2937">전체 설비용량</text>
+  <rect x="170" y="70" width="489" height="28" fill="#d1d5db"/>
+  <text x="182" y="89" font-size="13" font-weight="700" fill="#1f2937">약 163</text>
+
+  <text x="20" y="128" font-size="13" font-weight="700" fill="#1f2937">공급능력</text>
+  <rect x="170" y="110" width="334.8" height="28" fill="#0b6e4f"/>
+  <text x="182" y="129" font-size="13" font-weight="700" style="fill:#fff">111.6</text>
+  <text x="515" y="121" font-size="12" fill="#1f2937">차이 약 51: 정비, 계통 제약,</text>
+  <text x="515" y="137" font-size="12" fill="#1f2937">재생에너지 이용률 등</text>
+
+  <text x="20" y="162" font-size="13" font-weight="700" fill="#1f2937">수요 상한 전망</text>
+  <text x="20" y="178" font-size="12" fill="#6b7280">한파 + 태양광 적설</text>
+  <rect x="170" y="150" width="288" height="28" fill="#6b7280"/>
+  <text x="182" y="169" font-size="13" font-weight="700" style="fill:#fff">수요 96.0</text>
+  <rect x="458" y="150" width="46.8" height="28" fill="#f5a623"/>
+  <text x="481.4" y="169" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2937">15.6</text>
+  <text x="515" y="169" font-size="13" font-weight="700" fill="#1f2937">예비율 16.3%</text>
+
+  <text x="20" y="202" font-size="13" font-weight="700" fill="#1f2937">수요 기준 전망</text>
+  <text x="20" y="218" font-size="12" fill="#6b7280">통상적인 한파</text>
+  <rect x="170" y="190" width="271.8" height="28" fill="#6b7280"/>
+  <text x="182" y="209" font-size="13" font-weight="700" style="fill:#fff">수요 90.6</text>
+  <rect x="441.8" y="190" width="63" height="28" fill="#f5a623"/>
+  <text x="473.3" y="209" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2937">21.0</text>
+  <text x="515" y="209" font-size="13" font-weight="700" fill="#1f2937">예비율 23.2%</text>
+
+  <line x1="504.8" y1="104" x2="504.8" y2="224" stroke="#0b6e4f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="20" y1="240" x2="700" y2="240" stroke="#d1d5db"/>
+
+  <!-- 아래 패널: 22px/GW, 0점 x=170 -->
+  <text x="20" y="264" font-size="14" font-weight="800" fill="#1f2937">예비력만 확대해 비상단계와 비교 (GW)</text>
+  <text x="203" y="288" font-size="12" font-weight="700" text-anchor="middle" fill="#1f2937">심각 1.5 미만</text>
+  <text x="291" y="288" font-size="12" font-weight="700" text-anchor="middle" fill="#1f2937">준비 5.5 미만</text>
+
+  <text x="20" y="318" font-size="13" font-weight="700" fill="#1f2937">수요 상한 전망</text>
+  <rect x="170" y="300" width="343.2" height="26" fill="#f5a623"/>
+  <text x="521" y="318" font-size="13" font-weight="700" fill="#1f2937">15.6</text>
+
+  <text x="20" y="349" font-size="13" font-weight="700" fill="#1f2937">위에서 1.4GW</text>
+  <text x="20" y="364" font-size="13" font-weight="700" fill="#1f2937">원전 1기 정지</text>
+  <rect x="170" y="338" width="312.4" height="26" fill="#f5a623"/>
+  <text x="490" y="356" font-size="13" font-weight="700" fill="#1f2937">14.2 (예비율 14.8%)</text>
+
+  <text x="20" y="387" font-size="13" font-weight="700" fill="#1f2937">2026년 여름 피크</text>
+  <text x="20" y="402" font-size="12" fill="#6b7280">8월 7일 19시 실적</text>
+  <rect x="170" y="376" width="182.6" height="26" fill="#0b6e4f"/>
+  <text x="360" y="394" font-size="13" font-weight="700" fill="#1f2937">8.3 (예비율 8.7%)</text>
+
+  <line x1="203" y1="294" x2="203" y2="410" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="291" y1="294" x2="291" y2="410" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="20" y="432" font-size="12" fill="#1f2937">비상단계(예비력 미만 기준): 준비 5.5 · 관심 4.5 · 주의 3.5 · 경계 2.5 · 심각 1.5</text>
+  <text x="20" y="450" font-size="12" fill="#6b7280">위아래 그림은 눈금 크기가 다릅니다. 추가 예비자원 9.4는 예비력에 넣지 않았습니다.</text>
+
+  <text x="20" y="474" font-size="10.5" fill="#6b7280">출처: 기후에너지환경부 보도자료(2026.12.2), 이투데이·매일신문·전기신문(2026.12), MTN(2026.9.19),</text>
+  <text x="20" y="488" font-size="10.5" fill="#6b7280">전력거래소 비상단계 안내(2026.12.10 열람) · 예비율, 차이, 원전 정지 값은 직접 계산</text>
+</svg>
