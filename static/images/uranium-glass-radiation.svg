@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">우라늄 유리의 초록 형광은 자외선이 우라닐 이온의 전자를 들뜨게 하는 화학적 현상이고, 방사선은 우라늄 원자핵 붕괴로 조명과 무관하게 늘 나온다는 점을 나란히 보여 주고, 우라늄 10% 유리의 30cm·90cm 거리 감마 선량률을 서울 공간선량률과 로그 눈금으로 비교한 그림</title>
+  <rect x="0" y="0" width="720" height="520" fill="#f8faf9"/>
+  <text x="24" y="34" font-size="19" font-weight="800" fill="#1f2937">우라늄 유리: 빛나는 것과 방사선은 다른 이야기</text>
+  <text x="24" y="56" font-size="12" fill="#6b7280">초록빛은 전자가, 방사선은 원자핵이 만듭니다. 그래서 빛의 세기로 방사능을 판단할 수 없습니다.</text>
+
+  <!-- 왼쪽 상자: 형광 -->
+  <rect x="24" y="72" width="324" height="170" rx="10" fill="#ffffff" stroke="#0b6e4f" stroke-width="1.5"/>
+  <rect x="24" y="72" width="324" height="34" rx="10" fill="#0b6e4f"/>
+  <rect x="24" y="96" width="324" height="10" fill="#0b6e4f"/>
+  <text x="40" y="95" font-size="15" font-weight="800" style="fill:#fff">초록 형광 = 전자의 일(화학)</text>
+  <text x="40" y="130" font-size="13" fill="#1f2937">자외선(약 330nm)을 받은</text>
+  <text x="40" y="150" font-size="13" fill="#1f2937">우라닐 이온(UO₂²⁺)의 전자가 들떴다가</text>
+  <text x="40" y="170" font-size="13" fill="#1f2937">제자리로 오며 초록빛(약 530nm)을 냄</text>
+  <text x="40" y="198" font-size="13" font-weight="700" fill="#0b6e4f">블랙라이트를 끄면 바로 꺼짐</text>
+  <text x="40" y="222" font-size="12" fill="#6b7280">빛나지 않는 우라늄 유리도 있음(ORAU)</text>
+
+  <!-- 오른쪽 상자: 방사선 -->
+  <rect x="372" y="72" width="324" height="170" rx="10" fill="#ffffff" stroke="#f5a623" stroke-width="1.5"/>
+  <rect x="372" y="72" width="324" height="34" rx="10" fill="#f5a623"/>
+  <rect x="372" y="96" width="324" height="10" fill="#f5a623"/>
+  <text x="388" y="95" font-size="15" font-weight="800" fill="#1f2937">방사선 = 원자핵의 일(붕괴)</text>
+  <text x="388" y="130" font-size="13" fill="#1f2937"><tspan font-weight="700">알파</tspan>: 유리 속에서 대부분 멈춤</text>
+  <text x="388" y="154" font-size="13" fill="#1f2937"><tspan font-weight="700">베타</tspan>: 딸핵종 Pa-234m, 계수기가</text>
+  <text x="388" y="172" font-size="13" fill="#1f2937">주로 잡는 성분</text>
+  <text x="388" y="196" font-size="13" fill="#1f2937"><tspan font-weight="700">감마</tspan>: 63·93·186keV 약한 감마선</text>
+  <text x="388" y="222" font-size="13" font-weight="700" fill="#b45309">조명과 상관없이 늘 나옴</text>
+
+  <!-- 아래: 선량률 비교 -->
+  <text x="24" y="276" font-size="15" font-weight="800" fill="#1f2937">감마 선량률 비교 (μSv/h, 로그 눈금: 한 칸에 10배)</text>
+  <text x="24" y="296" font-size="12" fill="#6b7280">우라늄 10% 유리 가정(보통 유리는 2% 안팎) · NRC NUREG-1717 계산값</text>
+
+  <!-- 눈금선: x = 270 + 136*(log10(v)+3) -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="270" y1="308" x2="270" y2="438"/>
+    <line x1="406" y1="308" x2="406" y2="438"/>
+    <line x1="542" y1="308" x2="542" y2="438"/>
+    <line x1="678" y1="308" x2="678" y2="438"/>
+  </g>
+
+  <!-- 음료 컵 90cm 0.001 -->
+  <text x="24" y="330" font-size="13" fill="#1f2937">음료 컵, 90cm 거리</text>
+  <circle cx="270" cy="326" r="6" fill="#0b6e4f"/>
+  <text x="284" y="331" font-size="12" font-weight="700" fill="#0b6e4f">약 0.001</text>
+
+  <!-- 음료 컵 30cm 0.009 -> 270+136*0.954=399.8 -->
+  <text x="24" y="360" font-size="13" fill="#1f2937">음료 컵, 30cm 거리</text>
+  <rect x="270" y="349" width="130" height="14" rx="4" fill="#0b6e4f"/>
+  <text x="410" y="361" font-size="12" font-weight="700" fill="#0b6e4f">약 0.009</text>
+
+  <!-- 장식품 30cm 0.018 -> 270+136*1.255=440.7 -->
+  <text x="24" y="390" font-size="13" fill="#1f2937">장식품, 30cm 거리</text>
+  <rect x="270" y="379" width="171" height="14" rx="4" fill="#0b6e4f"/>
+  <text x="451" y="391" font-size="12" font-weight="700" fill="#0b6e4f">약 0.018</text>
+
+  <!-- 서울 0.10~0.15 -> 542 ~ 566 -->
+  <text x="24" y="420" font-size="13" font-weight="700" fill="#1f2937">서울 공간선량률(배경)</text>
+  <rect x="270" y="409" width="296" height="14" rx="4" fill="#6b7280" opacity="0.85"/>
+  <text x="576" y="421" font-size="12" font-weight="700" fill="#374151">0.10~0.15</text>
+
+  <!-- 축 -->
+  <line x1="270" y1="440" x2="678" y2="440" stroke="#6b7280" stroke-width="1"/>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="270" y="457">0.001</text>
+    <text x="406" y="457">0.01</text>
+    <text x="542" y="457">0.1</text>
+    <text x="678" y="457">1</text>
+  </g>
+
+  <text x="24" y="476" font-size="12" fill="#1f2937">NUREG-1717 최대 추정 연간 선량: 운송 노동자 약 0.04mSv (한국 연간 자연방사선 약 3mSv)</text>
+  <text x="24" y="494" font-size="10.5" fill="#6b7280">출처: ORAU 방사선 박물관(NRC NUREG-1717, 2001 인용), 히타치하이테크 우라늄 유리 형광 분석 자료,</text>
+  <text x="24" y="508" font-size="10.5" fill="#6b7280">국가 환경방사선 감시망(서울 공간선량률). 수치 기준 2026년 12월</text>
+</svg>
