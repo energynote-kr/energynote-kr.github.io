@@ -12,7 +12,7 @@
   </style>
   <rect x="0" y="0" width="720" height="470" fill="#f8faf9"/>
   <text x="20" y="30" class="title">Where Korea's i-SMR stands — timeline vs. leading SMRs abroad</text>
-  <text x="20" y="49" class="sub">● done   ○ target / plan   dashed line = Sept 2026 · SDA standard design approval · CP construction permit · OL operating license</text>
+  <text x="20" y="49" class="sub">● done   ○ target / plan   dashed line = Dec 2026 · SDA standard design approval · CP construction permit · OL operating license</text>
 
   <!-- Year axis: x = 140 + (year-2023)*43.1 -->
   <line x1="140" y1="72" x2="700" y2="72" stroke="#d1d5db" stroke-width="1"/>
@@ -35,9 +35,9 @@
     <line x1="657" y1="69" x2="657" y2="75"/><line x1="700" y1="70" x2="700" y2="74"/>
   </g>
 
-  <!-- "Now" line (September 2026 ≈ x 298) -->
-  <line x1="298" y1="94" x2="298" y2="362" stroke="#f5a623" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <text x="298" y="90" class="now" text-anchor="middle">Sept 2026 (now)</text>
+  <!-- "Now" line (December 2026 ≈ x 311) -->
+  <line x1="311" y1="94" x2="311" y2="362" stroke="#f5a623" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="311" y="90" class="now" text-anchor="middle">Dec 2026 (now)</text>
 
   <!-- Row 1: i-SMR (highlight band) -->
   <rect x="12" y="98" width="696" height="56" rx="8" fill="#e3f2ec"/>
@@ -78,9 +78,9 @@
   <circle cx="241" cy="258" r="5" fill="#6b7280"/>
   <text x="233" y="262" class="lab" text-anchor="end">Started May 2025</text>
   <circle cx="276" cy="258" r="5" fill="#6b7280"/>
-  <text x="303" y="262" class="labg">OL application Mar 2026</text>
-  <circle cx="480" cy="258" r="5" fill="#f8faf9" stroke="#6b7280" stroke-width="2"/>
-  <text x="489" y="262" class="labg">Grid connection target late 2030</text>
+  <text x="320" y="262" class="labg">OL application Mar 2026</text>
+  <circle cx="480" cy="258" r="5" fill="#f8faf9" stroke="#f5a623" stroke-width="2"/>
+  <text x="489" y="262" class="lab">Oct 2030 target dropped (Nov 2026)</text>
 
   <!-- Row 5: Oklo -->
   <text x="20" y="302" class="name">Oklo (US)</text>
@@ -96,14 +96,14 @@
   <line x1="140" y1="338" x2="700" y2="338" stroke="#e5e7eb" stroke-width="1"/>
   <text x="148" y="342" class="labg">Started 2021</text>
   <circle cx="287" cy="338" r="5" fill="#f8faf9" stroke="#f5a623" stroke-width="2"/>
-  <text x="310" y="342" class="lab">Target was H1 2026 → still pre-commissioning as of early Aug</text>
+  <text x="320" y="342" class="lab">Target was H1 2026 → no criticality announced by Dec 14</text>
 
   <!-- How to read -->
   <rect x="12" y="372" width="696" height="52" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
   <text x="28" y="393" class="lab" font-weight="700">How to read</text>
-  <text x="100" y="393" class="lab">Leaders abroad aim for first power around 2030; the first i-SMR unit targets 2035 — about five years behind.</text>
-  <text x="100" y="411" class="labg">Target dates usually slip; i-SMR seeks a repeatable standard design approval before any site license.</text>
+  <text x="100" y="393" class="lab">Leaders abroad target the early 2030s; the first i-SMR unit targets 2035, a few years behind.</text>
+  <text x="100" y="411" class="labg">Dates slip (OPG dropped Darlington’s 2030 target in Nov 2026); i-SMR needs SDA before a site license.</text>
 
-  <text x="20" y="448" class="sub">Sources: NSSC / KINS (Mar &amp; Aug 2026), KHNP site selection (June 2026), US NRC, Canada CNSC / OPG, IAEA PRIS</text>
-  <text x="20" y="462" class="sub">As of September 2026 · target years are the developers' own announcements and may change</text>
+  <text x="20" y="448" class="sub">Sources: NSSC / KINS (Mar &amp; Aug 2026), KHNP site selection (June 2026), US NRC, CNSC / OPG, World Nuclear News</text>
+  <text x="20" y="462" class="sub">As of December 15, 2026 · target years are the developers' own announcements and may change</text>
 </svg>
