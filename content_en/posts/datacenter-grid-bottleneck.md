@@ -1,10 +1,11 @@
 ---
-title: "Oklo's PJM withdrawal and Korea's 1.9% data center approvals: the grid is the bottleneck"
+title: "Data center grid bottleneck: Korea, PJM queues and transformers (2026)"
 date: 2026-09-03T12:30:00+09:00
-dataAsOf: "2026-10-02"
+lastmod: 2026-12-16T15:00:00+09:00
+dataAsOf: "2026-12-16"
 categories: ["Nuclear & Energy"]
-tags: ["data centers", "transmission", "HVDC", "transformers", "interconnection queue"]
-description: "Only 1.9% of Seoul-area data center power applications get approved. Oklo's 750 MW Virginia project was dropped from PJM's queue, and FERC rejected its complaint. Same bottleneck on both sides: the grid, not the plant."
+tags: ["data centers", "transmission", "HVDC", "transformers", "interconnection queue", "PJM", "Oklo"]
+description: "Only 1.9% of Seoul-area data center requests cleared (Mar 2026); Hanam's HVDC converter vote failed Dec 8. PJM's queue and Oklo's 750 MW case, as of Dec 2026."
 ---
 
 1.9 percent. That is the share of Seoul-area data center power applications that had cleared final approval through March 2026, out of 522 filings asking for a combined 33,592 MW, according to a July 2026 tally by CBRE Korea, the real estate services firm. Ten projects made it through.
@@ -15,8 +16,8 @@ Korea has electricity to spare in the east and south. **What it lacks is a way t
 
 > **Key takeaways**
 > - Seoul-area data center power applications have a 1.9 percent approval rate (as of March 2026). The constraint is transmission lines, substations and transformers, not generation.
-> - Korea's flagship East Coast–capital region HVDC line missed its June 2026 target and now runs to December 2027; transformer lead times worldwide are two to three years.
-> - The US PJM grid's average interconnection wait is 40 months. Oklo's 750 MW Virginia project was withdrawn from PJM's study cycle on August 3, 2026 over paperwork, not reactor technology.
+> - Korea's flagship East Coast–capital region HVDC line now runs to December 2027 for stage 1, and on December 8, 2026 the government said a resident vote in Hanam had effectively rejected a deal on the converter station at its Seoul end. Transformer lead times worldwide are two to three years.
+> - The US PJM grid's average interconnection wait is 40 months. Oklo's 750 MW Virginia project was withdrawn from PJM's study cycle on August 3, 2026 over paperwork, not reactor technology, and FERC declined to put it back on September 24.
 
 ## 1. Korea's map problem: power in the east and south, demand in Seoul
 
@@ -28,7 +29,7 @@ Three institutions run this process, and international readers will meet them ag
 
 - **KEPCO** (Korea Electric Power Corporation) is the state-controlled utility that owns the entire transmission and distribution grid and sells nearly all of Korea's electricity. Every data center's power application lands on its desk.
 - **MOTIE**, the Ministry of Trade, Industry and Energy, held the energy portfolio until October 1, 2025, when electricity, grid and energy-transition policy (and KEPCO, among 21 agencies) moved to the new **Ministry of Climate, Energy and Environment**; MOTIE, since renamed the Ministry of Trade, Industry and Resources, kept resources and overseas nuclear projects. The 2025 figures above came through MOTIE; the 2026 HVDC notice below came from the new ministry.
-- The **grid impact assessment** is a review, in force since June 14, 2024 under the Distributed Energy Act, that any new load of 10 MW or more anywhere in the country must pass before KEPCO will sign a supply contract. Its scoring favors sites outside the capital region, which is where it bites hardest. It is the gate that produces the 1.9 percent.
+- The **grid impact assessment** is a review, created by the Distributed Energy Act (in force since June 14, 2024), that any new load of 10 MW or more anywhere in the country must pass before KEPCO will sign a supply contract. Its scoring favors sites outside the capital region, which is where it bites hardest. It is the gate that produces the 1.9 percent.
 
 The policy intent is to push data centers out of Seoul: distributed-energy special zones and tax incentives are on offer for projects that move to the provinces. But relocated projects join a queue of their own.
 
@@ -51,7 +52,7 @@ The case that explains Korea's numbers is the **East Coast–capital region HVDC
 
 Local opposition changed the route and the technology, and both the stage 1 target (June 2025) and the stage 2 target (June 2026) came and went. In July 2026 the Ministry of Climate, Energy and Environment issued a notice extending the stage 1 (East Coast–Shin-Gapyeong) project period to **December 2027**.
 
-The gateway on the Seoul end is the **Dongseoul converter station** in Hanam, just east of the city. KEPCO won an administrative appeal in December 2024 against the local government's refusal to permit it, but the last local permit was still outstanding and, as of late July 2026, construction had not begun (Korean daily Hankook Ilbo, July 29, 2026).
+The gateway on the Seoul end is the **Dongseoul converter station** in Hanam, just east of the city. KEPCO won an administrative appeal in December 2024 against the local government's refusal to permit it, but the last local permit was still outstanding and, as of late July 2026, construction had not begun (Korean daily Hankook Ilbo, July 29, 2026). It still had not by mid-December; section 5 covers the failed deal.
 
 KEPCO estimates the delay costs it about **KRW 300 billion (about $220 million) a year**, and some east coast plants have been held below 20 percent utilization for lack of transmission capacity (Hankook Ilbo, July 2026). The country's cheapest electricity is sitting at the far end of a line that does not exist yet.
 
@@ -77,7 +78,7 @@ PJM issued a deficiency notice on May 15 listing six categories. Oklo says it cu
 
 On August 28 Oklo filed an emergency complaint with the Federal Energy Regulatory Commission (FERC), arguing the withdrawal means a delay of at least 14 months. On September 24 FERC rejected the complaint, finding Oklo had not shown PJM violated its tariff.
 
-Oklo can fix its application and enter PJM's next cycle, or use the Expedited Interconnection Track. Utility Dive reports that missing the current cycle means a delay of at least 18 months.
+That left Oklo two routes back: fix its application and enter PJM's next cycle, or use the Expedited Interconnection Track. Utility Dive reported that missing the current cycle means a delay of at least 18 months. As of mid-December 2026 I could find no public report that Oklo had taken either route.
 
 Nothing in the dispute is about the reactor. **More than a year of schedule is riding on connection paperwork**. That is what a queue weighs.
 
@@ -87,13 +88,37 @@ Here the argument splits, in Korea as in the US. One side says: put generation (
 
 Each side has a fair point against the other. The "build near demand" camp points to the reality that a single transmission line can take more than a decade. The "grid first" camp answers that a plant built next to Seoul still needs the same substations and transformers, so it changes the length of the wire but not the queue for the equipment.
 
+US tech companies have found a third way around the queue: buy the output of reactors that are already connected. That is why the near-term hyperscaler deals favor running plants, restarts and uprates, as our post on [why big tech buys power from existing nuclear plants](/en/posts/big-tech-existing-nuclear-plants/) explains. Existing reactors already have their grid connection.
+
 Environmental groups take a third position. Green Korea and the Green Transition Institute argued in August 2026 that the AI data center demand in the draft 12th Basic Plan rests on uncertain corporate investment plans and should be re-examined before it justifies new plants (Kyunghyang Shinmun, August 20, 2026).
 
-With Korea's 12th Basic Plan for Electricity Supply and Demand, the government's rolling 15-year power plan, being drafted and a public deliberation on new reactors under way (see [our post on the new-reactor debate](/en/posts/new-reactor-public-debate/)), the two camps agree on one thing: **the cost of the grid ends up in the electricity bill**, whichever way it is built. That includes SMRs. Where those fit into Korea's plans, our [i-SMR status report](/en/posts/korean-smr-ismr-status/) follows on its own. My own worry is simpler than either camp's case: the hotter the argument over which kind of power plant to build, the further the slowest item on the list, the wire, slips down the agenda.
+With Korea's 12th Basic Plan for Electricity Supply and Demand, the government's rolling 15-year power plan, still unfinished and the new-reactor question still open (see [our post on the new-reactor debate](/en/posts/new-reactor-public-debate/)), the two camps agree on one thing: **the cost of the grid ends up in the electricity bill**, whichever way it is built. That includes SMRs. Where those fit into Korea's plans, our [i-SMR status report](/en/posts/korean-smr-ismr-status/) follows on its own. My own worry is simpler than either camp's case: the hotter the argument over which kind of power plant to build, the further the slowest item on the list, the wire, slips down the agenda.
+
+## 5. What changed between October and December 2026
+
+The short version: the rules moved, the wires did not.
+
+### Korea
+
+- **Tighter gate for Seoul**. On November 15, 2026 the Ministry of Climate, Energy and Environment announced that the grid impact assessment, run as a pilot since August 2024, now has a formal regulation, effective November 16. The pass mark for capital-region data centers rose from 70 to 75 points, a new "power-use density" item deducts 5 points in crowded areas, and approval notices can no longer be transferred and expire after one year (one extension allowed). The ministry promised a detailed manual by the end of 2026 and an online filing system in early 2027.
+- **A deal, then a no vote**. A consultative body of the ministry, KEPCO, residents of Hanam's Gamil district and the local lawmaker's office, set up on August 26, met 17 times and reached a draft agreement on the Dongseoul converter station, announced November 25 (Korean daily Segye Ilbo). Residents of 18 apartment complexes then voted on it. On December 8, with 17 of the 18 complexes counted, the ministry reported 57.3 percent against and 42.7 percent for, on turnout of about 60.7 percent, and called the deal effectively rejected (ministry press release, December 8, 2026).
+- **The legal route**. On December 10 KEPCO said it would start procedures under the National Grid Expansion Special Act within the year. If the plan is approved under that act, building permits and other local consents are deemed granted. On December 14 Hanam's mayor urged KEPCO to stop pushing the project through unilaterally and restated the city's position that it would not grant a building permit without residents' acceptance (Kukinews, December 14, 2026).
+- **What it means for the line**. Each stage of the HVDC line carries 4 GW. Stage 1 runs 230 km from Uljin to the Shin-Gapyeong converter, and its completion date has slipped to December 2027. Stage 2 is the 50 km leg into Dongseoul. A KEPCO bid notice puts that line work at 44 months, so it would finish in the second half of 2030 at the earliest even with an immediate start (Seoul Economic Daily, December 8, 2026).
+- **The demand number is in dispute**. The August 2026 re-forecast for the 12th Basic Plan raised the 2040 net increase in data center peak demand to 11.9 GW, from about 4 GW in April. At the October 6 parliamentary audit, Climate Minister Kim Sung-hwan conceded the figure may be partly overestimated (SBS and YTN reports, October 6, 2026). The government draft, first due in October, had been pushed to December. As of December 16 it had not appeared, and the opposition People Power Party's policy chief, Im Yi-ja, hosted a National Assembly forum that day asking why it was late.
+
+### United States
+
+- **PJM's first reformed cycle is in study**. Phase I of Cycle 1 started September 28, 2026 with 617 projects totaling about 169 GW, down from 811 applications; gas leads with 81 GW and nuclear accounts for 17.6 GW. PJM describes the study as a one-to-two-year process (PJM Inside Lines, September 30, 2026).
+- **The fast lane has its first users**. PJM accepted its first three Expedited Interconnection Track projects in October 2026 and a fourth on November 10: three battery projects of 500 to 860 MW and a 455 MW upgrade at an existing gas plant, all expected online in mid-2029. The track takes up to 10 projects a year of at least 250 MW that can run within three years, and it closes at the end of 2027. None of the four is nuclear.
+- **Capacity prices**. PJM's July 2026 auction for 2028/29 cleared at its $325/MW-day cap and came in 6,831 MW short of the reliability requirement, with data center load named as a driver. Bidding for the 2029/30 auction ran December 9 to 15, against a forecast peak of 171,916 MW, 3.6 percent above the previous auction. Results are due December 22, 2026.
+
+Nothing newer than the figures in section 2 has come from Wood Mackenzie on transformers, or from Berkeley Lab on queue totals, as of this update.
 
 ## Where this goes next
 
-Three dates will show whether the wall is moving. In Korea, whether the Dongseoul converter station finally breaks ground in the second half of 2026, and whether the December 2027 date for stage 1 of the East Coast line holds. In the US, how Oklo responds after FERC rejected its complaint on September 24, by curing its application for the next cycle or taking the Expedited Interconnection Track, which will signal how much slack PJM has to give data center-linked projects, and Wood Mackenzie's next transformer lead-time survey, which will say whether the two-to-three-year wait has started to shorten.
+The next six months are mostly paperwork, which is the point of this post. In Korea, watch whether the ministry approves the Dongseoul plan under the special act and whether Hanam takes it to court, and whether the Shin-Gapyeong section is finished by its December 2027 deadline. The 12th Basic Plan draft will show whether the 11.9 GW data center figure survives.
+
+In the US, PJM's 2029/30 auction results on December 22 will show whether data center load keeps prices pinned at the cap. Oklo still has the next cycle or the expedited track open to it. Which one it uses, and when, will say a lot about how much room PJM's rules leave for nuclear-linked projects. Speaking as someone trained in nuclear engineering, I find it telling that a year of reactor schedule can hinge on a ride-through model. The physics was never the question.
 
 ## Industry note
 
@@ -103,4 +128,4 @@ The value chain here sits one step downstream of the power plant: transformers, 
 
 ---
 
-*Sources: IDC Korea, Korean data center power demand forecast (June 2025); MOTIE and KEPCO, data center electricity-supply application status submitted to the National Assembly (July 2025); CBRE Korea, data center grid impact assessment status (July 2026); Ministry of Climate, Energy and Environment Notice No. 2026-168 on the East Coast–Shin-Gapyeong HVDC project period (July 2026); Hankook Ilbo and Kyeongin Ilbo reports on the Dongseoul converter station (2026); Seoul Economic Daily, KEPCO nationwide data center grid impact assessment status (August 2026); Kyunghyang Shinmun report on civic groups' response to the 12th Basic Plan demand forecast (August 2026); Wood Mackenzie transformer lead-time surveys (2025–2026, as reported by POWER and Data Center Knowledge); PJM interconnection reform materials (2026); Carbon Direct, PJM and ERCOT queue analysis (May 2026); RMI, "PJM's Speed to Power Problem" (2025); Lawrence Berkeley National Laboratory, "Queued Up 2026"; Utility Dive reporting on Oklo's FERC complaint EL26-101 (2026); Utility Dive, "FERC rejects Oklo complaint" (September 25, 2026); Shin & Kim client note on the Ministry of Climate, Energy and Environment (September 2025); Kim & Chang note on the Distributed Energy Act enforcement decree (2024); company investor relations materials*
+*Sources: IDC Korea, Korean data center power demand forecast (June 2025); MOTIE and KEPCO, data center electricity-supply application status submitted to the National Assembly (July 2025); CBRE Korea, data center grid impact assessment status (July 2026); Ministry of Climate, Energy and Environment Notice No. 2026-168 on the East Coast–Shin-Gapyeong HVDC project period (July 2026); Hankook Ilbo and Kyeongin Ilbo reports on the Dongseoul converter station (2026); Seoul Economic Daily, KEPCO nationwide data center grid impact assessment status (August 2026); Kyunghyang Shinmun report on civic groups' response to the 12th Basic Plan demand forecast (August 2026); Wood Mackenzie transformer lead-time surveys (2025–2026, as reported by POWER and Data Center Knowledge); PJM interconnection reform materials (2026); Carbon Direct, PJM and ERCOT queue analysis (May 2026); RMI, "PJM's Speed to Power Problem" (2025); Lawrence Berkeley National Laboratory, "Queued Up 2026"; Utility Dive reporting on Oklo's FERC complaint EL26-101 (2026); Utility Dive, "FERC rejects Oklo complaint" (September 25, 2026); Shin & Kim client note on the Ministry of Climate, Energy and Environment (September 2025); Kim & Chang note on the Distributed Energy Act enforcement decree (2024); Ministry of Climate, Energy and Environment press release on the grid impact assessment regulation (November 15, 2026); Segye Ilbo on the Dongseoul consultative agreement (November 25, 2026); Ministry of Climate, Energy and Environment press release on the Dongseoul resident vote (December 8, 2026); Kukinews on Hanam's response (December 14, 2026); Seoul Economic Daily on HVDC stage 1 and 2 schedules (December 8, 2026); Korean press reports on KEPCO's special-act plan (December 10, 2026); SBS and YTN on the October 6 parliamentary audit (2026); Asia Time on the December 16 National Assembly forum (December 16, 2026); PJM Inside Lines on Cycle 1 Phase I (September 30, 2026), Expedited Interconnection Track acceptances (November 10, 2026), the 2028/2029 capacity auction (July 14, 2026) and the 2029/2030 auction opening (December 9, 2026); PJM, 2029/2030 Base Residual Auction planning parameters (2026); company investor relations materials*
