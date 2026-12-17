@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">APR1400 계통도. 위쪽은 격납건물 안의 원자로·증기발생기 2대·가압기·냉각재펌프로 이뤄진 1차 계통과 주증기·터빈·발전기·복수기·급수로 이어지는 2차 계통, 아래쪽은 격납건물 내 재장전수탱크에서 안전주입펌프 4대를 거쳐 원자로용기에 직접 주입하는 안전주입계통과 안전주입탱크·가압기 안전방출밸브의 흐름을 단순화해 그린 개념도</title>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0b6e4f"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-size: 17px; font-weight: 800; fill: #1f2937; }
+    .sub { font-size: 11px; fill: #6b7280; }
+    .hd { font-size: 13px; font-weight: 800; fill: #1f2937; }
+    .lab { font-size: 12px; font-weight: 700; fill: #1f2937; }
+    .lab2 { font-size: 11px; fill: #6b7280; }
+    .in { font-size: 12px; font-weight: 700; fill: #ffffff; }
+    .hot { font-size: 11px; font-weight: 700; fill: #c2410c; }
+    .cold { font-size: 11px; font-weight: 700; fill: #2563eb; }
+    .src { font-size: 10px; fill: #6b7280; }
+  </style>
+  <rect x="0" y="0" width="720" height="520" fill="#f8faf9"/>
+  <text x="20" y="28" class="title">APR1400 계통도: 1차·2차 계통과 4계열 안전주입</text>
+  <text x="20" y="46" class="sub">위: 전기를 만드는 길(평상시) · 아래: 사고 때 물을 넣는 길(안전주입계통) · 배관·밸브 대부분을 생략한 개념도</text>
+
+  <!-- ===== 위 패널: 1차·2차 계통 ===== -->
+  <text x="20" y="64" class="lab2" style="font-weight:700">격납건물(원자로 건물)</text>
+  <rect x="20" y="70" width="390" height="200" rx="10" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+
+  <!-- 주증기 헤더 -->
+  <path d="M77,100 V82 H343" fill="none" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M343,100 V82 H470" fill="none" stroke="#9ca3af" stroke-width="4" marker-end="url(#ah)"/>
+  <text x="432" y="65" class="lab2" text-anchor="middle" style="font-weight:700">주증기</text>
+
+  <!-- 루프 1 -->
+  <path d="M185,150 H125 V222 H92 V206" fill="none" stroke="#c2410c" stroke-width="5"/>
+  <path d="M62,206 V245 H160 V215 H185" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <circle cx="95" cy="245" r="9" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+  <circle cx="130" cy="245" r="9" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+  <text x="155" y="143" class="hot" text-anchor="middle">고온관</text>
+  <text x="111" y="264" class="cold" text-anchor="middle">저온관·냉각재펌프</text>
+
+  <!-- 루프 2 -->
+  <path d="M235,150 H295 V222 H328 V206" fill="none" stroke="#c2410c" stroke-width="5"/>
+  <path d="M358,206 V245 H260 V215 H235" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <circle cx="290" cy="245" r="9" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+  <circle cx="325" cy="245" r="9" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+  <text x="309" y="264" class="cold" text-anchor="middle">저온관·냉각재펌프</text>
+
+  <!-- 증기발생기 -->
+  <rect x="50" y="100" width="54" height="106" rx="14" fill="#0b6e4f"/>
+  <text x="77" y="148" class="in" text-anchor="middle" style="fill:#fff">증기</text>
+  <text x="77" y="164" class="in" text-anchor="middle" style="fill:#fff">발생기</text>
+  <rect x="316" y="100" width="54" height="106" rx="14" fill="#0b6e4f"/>
+  <text x="343" y="148" class="in" text-anchor="middle" style="fill:#fff">증기</text>
+  <text x="343" y="164" class="in" text-anchor="middle" style="fill:#fff">발생기</text>
+
+  <!-- 원자로 -->
+  <rect x="185" y="108" width="50" height="124" rx="20" fill="#1f2937"/>
+  <text x="210" y="168" class="in" text-anchor="middle" style="fill:#fff">원자로</text>
+  <text x="210" y="184" class="in" text-anchor="middle" style="fill:#fff;font-size:11px;font-weight:400">노심</text>
+
+  <!-- 가압기 -->
+  <line x1="271" y1="134" x2="271" y2="150" stroke="#c2410c" stroke-width="3"/>
+  <rect x="259" y="100" width="24" height="36" rx="10" fill="#f5a623"/>
+  <text x="244" y="96" class="lab" text-anchor="end" style="font-size:11px">가압기</text>
+
+  <!-- 2차 계통: 터빈·발전기·복수기 -->
+  <path d="M470,70 L560,58 L560,132 L470,120 Z" fill="#e5e7eb" stroke="#6b7280"/>
+  <text x="515" y="100" class="lab" text-anchor="middle">터빈</text>
+  <line x1="560" y1="95" x2="600" y2="95" stroke="#6b7280" stroke-width="4"/>
+  <rect x="600" y="76" width="90" height="38" rx="8" fill="#e5e7eb" stroke="#6b7280"/>
+  <text x="645" y="100" class="lab" text-anchor="middle">발전기</text>
+  <path d="M515,124 V158" fill="none" stroke="#9ca3af" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="470" y="160" width="90" height="44" rx="8" fill="#e5e7eb" stroke="#6b7280"/>
+  <text x="515" y="187" class="lab" text-anchor="middle">복수기</text>
+  <path d="M640,172 H564" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ah)"/>
+  <path d="M564,192 H640" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="602" y="166" class="cold" text-anchor="middle">바닷물</text>
+  <text x="602" y="220" class="lab2" text-anchor="middle">(국내·바라카 냉각수)</text>
+
+  <!-- 급수 -->
+  <path d="M515,204 V232 H390 V150 H374" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#ah)"/>
+  <circle cx="455" cy="232" r="9" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+  <text x="455" y="256" class="cold" text-anchor="middle">급수펌프</text>
+  <text x="430" y="146" class="cold" text-anchor="middle">급수</text>
+
+  <text x="20" y="288" class="lab2">1차 계통 루프 2개: 증기발생기 2·고온관 2·저온관 4·냉각재펌프 4 (그림은 루프마다 저온관 1개로 줄임)</text>
+
+  <!-- ===== 아래 패널: 안전주입 ===== -->
+  <line x1="20" y1="300" x2="700" y2="300" stroke="#e5e7eb"/>
+  <text x="20" y="320" class="hd">사고 때 물을 넣는 길: 펌프가 중심인 능동형 4계열 + 피동 장치</text>
+
+  <rect x="20" y="334" width="200" height="64" rx="8" fill="#ffffff" stroke="#0b6e4f" stroke-width="1.5"/>
+  <text x="120" y="360" class="lab" text-anchor="middle">재장전수탱크(IRWST)</text>
+  <text x="120" y="380" class="lab2" text-anchor="middle">격납건물 안에 둔 비상 냉각수</text>
+
+  <path d="M220,366 H256" fill="none" stroke="#0b6e4f" stroke-width="2.5" marker-end="url(#ahg)"/>
+
+  <rect x="260" y="334" width="190" height="64" rx="8" fill="#0b6e4f"/>
+  <text x="355" y="360" class="in" text-anchor="middle" style="fill:#fff">안전주입펌프 4대</text>
+  <text x="355" y="380" class="in" text-anchor="middle" style="fill:#fff;font-size:11px;font-weight:400">분리된 구역 · 비상디젤 전원</text>
+
+  <path d="M450,366 H486" fill="none" stroke="#0b6e4f" stroke-width="2.5" marker-end="url(#ahg)"/>
+
+  <rect x="490" y="334" width="210" height="64" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="595" y="360" class="lab" text-anchor="middle">원자로용기 직접주입(DVI)</text>
+  <text x="595" y="380" class="lab2" text-anchor="middle">노즐 4개 · 저온관을 거치지 않음</text>
+
+  <rect x="260" y="414" width="190" height="56" rx="8" fill="#ffffff" stroke="#f5a623" stroke-width="1.5"/>
+  <text x="355" y="437" class="lab" text-anchor="middle">안전주입탱크 4기</text>
+  <text x="355" y="456" class="lab2" text-anchor="middle">질소 가압 · 전원 없이 · 유체장치</text>
+  <path d="M450,442 H595 V402" fill="none" stroke="#f5a623" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+  <text x="522" y="436" class="lab2" text-anchor="middle">압력이 떨어지면</text>
+
+  <rect x="20" y="414" width="200" height="56" rx="8" fill="#ffffff" stroke="#f5a623" stroke-width="1.5"/>
+  <text x="120" y="437" class="lab" text-anchor="middle">가압기 안전방출밸브</text>
+  <text x="120" y="456" class="lab2" text-anchor="middle">증기를 IRWST로 보내 응축</text>
+  <path d="M120,414 V402" fill="none" stroke="#f5a623" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+
+  <text x="20" y="490" class="lab2">중대사고 때: 운전원이 밸브를 열어 IRWST 물을 원자로 공동으로 보내 녹은 노심을 펼쳐 식힘 (기본 설계에 코어캐처 없음)</text>
+
+  <text x="20" y="508" class="src">자료: 미국 NRC APR1400 최종안전평가보고서(2018), OECD 원자력기구 MDEP 기술보고서 TR-APR1400-01, IAEA ARIS · 부지 조건에 따라 다른 부분 있음</text>
+</svg>
