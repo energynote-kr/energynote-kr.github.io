@@ -1,11 +1,11 @@
 ---
 title: "Nuclear decommissioning market size: 4 estimates ($7.5B–$18.5B) compared, and who pays"
 date: 2026-09-05T23:56:00+09:00
-lastmod: 2026-11-11T15:00:00+09:00
-dataAsOf: "2026-11-11"
+lastmod: 2026-12-18T15:00:00+09:00
+dataAsOf: "2026-12-18"
 categories: ["Nuclear & Energy"]
-tags: ["decommissioning", "decommissioning market", "Kori-1", "nuclear industry", "KHNP", "Doosan Enerbility"]
-description: "Nuclear power reactor decommissioning market size: IMARC, Market.us, GMI and Meticulous put 2025 at $7.5B–$18.5B, growing 4–6.8% a year. Why they differ, who pays, Korea's Kori-1."
+tags: ["decommissioning", "decommissioning market", "Kori-1", "nuclear industry", "KHNP", "Doosan Enerbility", "Japan", "Fukushima Daiichi"]
+description: "Nuclear power reactor decommissioning market size: 4 estimates put 2025 at $7.5B–$18.5B. Why they differ, who pays, Japan's 24 retired units, Korea's Kori-1."
 ---
 
 Ask market research firms how big the nuclear decommissioning market is and you get answers between about $7.5 billion and $18.5 billion a year. Same industry, same year. The spread is not sloppiness: the firms are measuring different things.
@@ -14,7 +14,7 @@ This post sorts out those numbers, then follows the money to where it actually c
 
 > **Key takeaways**
 > - Most published estimates put decommissioning services at roughly $7.5–10 billion in 2025, growing 4–7% a year. Higher figures come from wider definitions that fold in waste management or legacy-site cleanup.
-> - The money is not new demand. It comes from funds that utilities built up from electricity bills while their plants ran: about $100 billion in US trust funds, for example. The market grows as those funds get spent.
+> - The money is not new demand. It comes from funds that utilities built up from electricity bills while their plants ran: about $100 billion in US trust funds, for example. Japan began moving its utilities' reserves to an outside body, NuRO, in 2024. The market grows as those funds get spent.
 > - Korea's piece is one approved project so far, Kori-1, costed at about KRW 1,071.3 billion ($790 million) and due to finish in 2037. It is also the track record Korean firms need before anyone abroad will hire them.
 
 ## 1. How big is the nuclear decommissioning market?
@@ -55,6 +55,28 @@ Permanently shut-down power reactors, selected countries (IAEA PRIS, January 202
 
 The UK figure is large because its early reactors cost far more to take apart per unit of capacity than modern light-water reactors. That makes the UK one of the largest pools of decommissioning money. It is mostly run through one public body, the Nuclear Decommissioning Authority (NDA).
 
+### Japan: two markets in one country
+
+Japan is missing from the table, but not from the pipeline. Its Seventh Strategic Energy Plan (February 2025) counts 18 commercial reactors already decided for decommissioning outside Fukushima Daiichi, including all four units at neighboring Fukushima Daini. Add Daiichi's six units and the total is 24.
+
+The funding rules changed recently. Under a 2023 law passed with Japan's GX decarbonization package, from fiscal 2024 utilities stopped building up decommissioning reserves on their own books. The balances already saved are moving to an outside body in stages.
+
+They now pay yearly contributions to the Nuclear Reprocessing and Decommissioning Facilitation Organization of Japan (NuRO). It reimburses them after the work is done. For fiscal 2024, ten power companies were asked for about ¥135.2 billion (about $900 million), including ¥92.7 billion of past reserves being transferred, Jiji Press reported in September 2024.
+
+That oversight is already being tested. On August 27, 2026 Chubu Electric disclosed that figures in reports and cost claims it filed with NuRO for fiscal 2024 dismantling work at Hamaoka 1 and 2 had been rewritten. At least 14 cases were involved, covering about ¥800 million in reimbursements.
+
+Physical progress is slow but real:
+
+- **JPDR.** Japan's first power-generating reactor, a small demonstration unit, was fully dismantled by March 1996.
+- **Hamaoka 1 and 2.** The regulator, the Nuclear Regulation Authority (NRA), approved the reactor-dismantling stage on December 18, 2024. In March 2025 Chubu removed the lid of the unit 2 pressure vessel, the first commercial reactor dismantling in Japan. Completion is planned for fiscal 2042.
+- **Tokai.** Japan's first commercial plant, gas-cooled and shut in 1998, still has its reactor standing. In a December 2023 filing to the NRA, Japan Atomic Power moved the start of reactor-area dismantling from fiscal 2024 to fiscal 2029, and the end of decommissioning to fiscal 2035.
+
+Fukushima Daiichi is a separate category: an accident cleanup run by TEPCO under a government roadmap, not a normal contract market. In December 2016 METI, Japan's industry ministry, put decommissioning at about ¥8 trillion (about $53 billion). That is for one site.
+
+TEPCO retrieved about 0.7 grams of melted fuel from unit 2 in November 2024 and a second sample in April 2025. In July 2025 it said full-scale retrieval would not start until 2037 or later. It kept the roadmap's 2041–2051 completion window.
+
+One gap stands out to me. TEPCO estimates about 880 tonnes of debris across three reactors, and so far it has come out a gram at a time, by remote tools. Seen from radiation protection, that pace is set by dose: the debris is far too radioactive for anyone to work beside it.
+
 ### What one reactor costs
 
 A 2016 OECD Nuclear Energy Agency survey put the total for a US reactor at $544–821 million in 2013 dollars. Korea's Kori-1 estimate, about $790 million, sits inside that band. Smaller and older designs cost more per megawatt, which is why per-reactor averages can mislead.
@@ -82,7 +104,11 @@ The United States produced a business model the rest of the world watches. Inste
 - **NorthStar** led the consortium that bought Vermont Yankee, and by the end of 2025 about 99% of the site had been demolished.
 - **Holtec** took ownership of Indian Point in New York in 2021 for prompt dismantling.
 
-Holtec's Palisades plant in Michigan shows how quickly the story can turn. Bought in 2022 to be decommissioned, it is now being prepared to restart instead, on the back of new demand for low-carbon power. The restart is not done yet. Fuel loading began on August 30, 2026, then stalled when an assembly tipped inside the reactor. The NRC approved a one-time recovery method on October 13, and Holtec removed the assembly on October 21. As of November 11 no restart date has been announced.
+Holtec's Palisades plant in Michigan shows how quickly the story can turn. Bought in 2022 to be decommissioned, it is now being prepared to restart instead, on the back of new demand for low-carbon power. The restart is not done yet.
+
+Fuel loading began on August 30, 2026. It stalled when an assembly tipped inside the reactor. The NRC approved a one-time recovery method on October 13, and Holtec removed the assembly on October 21.
+
+Then the pace picked up. By November 30 all 204 fuel assemblies were in the core, the reactor head was back on and the plant was in cold shutdown. Startup testing, criticality and grid connection still lie ahead, and as of early December Holtec had given no restart date.
 
 ## 4. Decommissioning is radiation management, not demolition
 
@@ -123,7 +149,7 @@ Every time decommissioning makes the Korean news, small shares tagged with the t
 
 ## Where this goes next
 
-Globally, watch the US trust-fund model and whether more shut plants are restarted rather than dismantled, as Holtec is attempting at Palisades. In Korea, the dated events are all on the Kori-1 site: the contracts after the current non-controlled-area work, the licensing of the on-site dry storage that gates the 2031 fuel removal, and whether the 2035 and 2037 milestones hold. For the waste end of the story, see [our tour of the world's repositories](/en/posts/world-repositories/), and for where decommissioning sits among Korean firms, [Korea's nuclear industry map](/en/posts/korea-nuclear-industry-map/).
+Globally, watch the US trust-fund model and whether more shut plants are restarted rather than dismantled, as Holtec is attempting at Palisades. In Japan, the markers are reactor cutting at Hamaoka, the fiscal 2029 start at Tokai, and whether Fukushima Daiichi's debris schedule slips again. In Korea, the dated events are all on the Kori-1 site: the contracts after the current non-controlled-area work, the licensing of the on-site dry storage that gates the 2031 fuel removal, and whether the 2035 and 2037 milestones hold. For the waste end of the story, see [our tour of the world's repositories](/en/posts/world-repositories/), and for where decommissioning sits among Korean firms, [Korea's nuclear industry map](/en/posts/korea-nuclear-industry-map/).
 
 ## Industry note
 
@@ -145,4 +171,4 @@ In the United States, BWX Technologies (NYSE: BWXT), long the builder of reactor
 
 ---
 
-*Sources: World Nuclear Association, "Decommissioning Nuclear Facilities" (updated March 2026); IAEA Power Reactor Information System (PRIS), permanent shutdown reactors by country (January 2026); OECD Nuclear Energy Agency, decommissioning cost survey (2016); UK National Audit Office, Department for Energy Security and Net Zero accounts 2024-25 (2025); US NRC decommissioning trust fund data (2024); IMARC Group, Market.us, Global Market Insights and Meticulous Research, nuclear decommissioning market reports (2025–2026); Nuclear Safety and Security Commission (NSSC), decision approving the Kori-1 final decommissioning plan (June 2025); Korea Hydro & Nuclear Power (KHNP), Kori-1 decommissioning plan materials; Doosan Enerbility, announcement of the Kori-1 non-controlled-area decommissioning contract (November 2025); American Nuclear Society (Nuclear News) and US press reporting on the Palisades restart (2026); US NRC, Palisades License Amendment No. 283 (October 2026); Michigan Public, Palisades fuel assembly removal (October 22, 2026); InsightN Power, Kori dry storage licensing schedule (October 2026); Korean press reports (2025–2026).*
+*Sources: World Nuclear Association, "Decommissioning Nuclear Facilities" (updated March 2026); IAEA Power Reactor Information System (PRIS), permanent shutdown reactors by country (January 2026); OECD Nuclear Energy Agency, decommissioning cost survey (2016); UK National Audit Office, Department for Energy Security and Net Zero accounts 2024-25 (2025); US NRC decommissioning trust fund data (2024); IMARC Group, Market.us, Global Market Insights and Meticulous Research, nuclear decommissioning market reports (2025–2026); Nuclear Safety and Security Commission (NSSC), decision approving the Kori-1 final decommissioning plan (June 2025); Korea Hydro & Nuclear Power (KHNP), Kori-1 decommissioning plan materials; Doosan Enerbility, announcement of the Kori-1 non-controlled-area decommissioning contract (November 2025); American Nuclear Society (Nuclear News) and US press reporting on the Palisades restart (2026); US NRC, Palisades License Amendment No. 283 (October 2026); Michigan Public, Palisades fuel assembly removal (October 22, 2026); InsightN Power, Kori dry storage licensing schedule (October 2026); Korean press reports (2025–2026); NucNet, Power Engineering and The National, Palisades fuel loading and cold shutdown (December 2026); Government of Japan, Seventh Strategic Energy Plan (February 2025); Jiji Press, fiscal 2024 decommissioning contributions to NuRO (September 2024); Chubu Electric Power, Hamaoka 1 and 2 stage-three approval (December 2024) and report on NuRO filings (August 2026); World Nuclear News, Hamaoka 2 reactor dismantling (March 2025); Nuclear Regulation Authority of Japan, Tokai Power Station decommissioning plan change (December 2023); Japan Atomic Energy Agency, JPDR decommissioning records; Reuters, METI Fukushima cost estimate (December 2016); Nippon.com, Fukushima Daiichi debris retrieval (March 2025); Associated Press and World Nuclear News, Fukushima Daiichi debris retrieval delay (July 2025).*
