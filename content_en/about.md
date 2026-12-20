@@ -23,6 +23,14 @@ The EnergyNote editor studied nuclear engineering and radiation science and writ
 3. **Both sides of contested questions.** New nuclear build, Fukushima discharge and low-dose radiation are argued on the merits, with the counter-arguments stated in their strongest form.
 4. **No hype.** SMRs are one of several candidate technologies, not a settled future. Company targets are reported as targets.
 
+## What you will not easily find elsewhere
+
+- **A tool you can use.** The [annual radiation dose calculator](/en/tools/dose-calculator/) puts your CT scans, X-rays and flights next to Korea's natural background (about 3 mSv a year) and the dose limits. Inputs stay in your browser. Every per-exam value and its source is listed on the same page.
+- **Articles that are revised, not left to age.** The [SMR status tracker](/en/posts/smr-global-status-2026/) sorts projects by licensing stage. When Dow's Long Mott project (four X-energy Xe-100 units) received its NRC construction permit in November 2026, the table was re-sorted and the "Data as of" date moved with it.
+- **Corrections in the open.** When a figure turns out to be wrong after publication, the fix is noted on the page. On December 20, 2026, for example, three exam doses in the calculator were corrected after being rechecked against the RadiologyInfo table it cites.
+
+The diagrams in the articles, such as reactor system layouts and dose comparisons, are drawn by the author.
+
 ## Disclaimers
 
 - **Health.** Articles on radiation and health are general information from a radiation-protection perspective and do not replace medical diagnosis or treatment. Consult your physician for decisions about examinations or treatment.

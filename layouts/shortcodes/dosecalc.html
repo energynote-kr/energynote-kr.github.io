@@ -11,10 +11,10 @@
       <legend>{{ if $en }}2. Medical imaging in the last 12 months (number of exams){{ else }}2. 최근 1년 의료 영상 검사 (횟수){{ end }}</legend>
       <div class="dc-rows">
         <label><span>{{ if $en }}Chest X-ray{{ else }}흉부 엑스레이{{ end }} <small>0.1 mSv</small></span><input type="number" name="cxr" min="0" max="99" value="0"></label>
-        <label><span>{{ if $en }}Dental X-ray (panoramic){{ else }}치과 엑스레이(파노라마){{ end }} <small>0.01 mSv</small></span><input type="number" name="dental" min="0" max="99" value="0"></label>
-        <label><span>{{ if $en }}Mammography{{ else }}유방촬영(맘모그래피){{ end }} <small>0.4 mSv</small></span><input type="number" name="mammo" min="0" max="99" value="0"></label>
+        <label><span>{{ if $en }}Dental X-ray (panoramic){{ else }}치과 엑스레이(파노라마){{ end }} <small>0.025 mSv</small></span><input type="number" name="dental" min="0" max="99" value="0"></label>
+        <label><span>{{ if $en }}Mammography{{ else }}유방촬영(맘모그래피){{ end }} <small>0.3 mSv</small></span><input type="number" name="mammo" min="0" max="99" value="0"></label>
         <label><span>{{ if $en }}Bone density (DXA){{ else }}골밀도 검사(DXA){{ end }} <small>0.001 mSv</small></span><input type="number" name="dxa" min="0" max="99" value="0"></label>
-        <label><span>{{ if $en }}Head CT{{ else }}두부(머리) CT{{ end }} <small>2 mSv</small></span><input type="number" name="headct" min="0" max="99" value="0"></label>
+        <label><span>{{ if $en }}Head CT{{ else }}두부(머리) CT{{ end }} <small>1.6 mSv</small></span><input type="number" name="headct" min="0" max="99" value="0"></label>
         <label><span>{{ if $en }}Low-dose lung CT{{ else }}저선량 폐 CT{{ end }} <small>1.5 mSv</small></span><input type="number" name="ldct" min="0" max="99" value="0"></label>
         <label><span>{{ if $en }}Chest CT{{ else }}흉부 CT{{ end }} <small>7 mSv</small></span><input type="number" name="chestct" min="0" max="99" value="0"></label>
         <label><span>{{ if $en }}Abdomen/pelvis CT{{ else }}복부·골반 CT{{ end }} <small>9 mSv</small></span><input type="number" name="abdct" min="0" max="99" value="0"></label>
@@ -53,7 +53,7 @@
   var root=document.getElementById('dc'); if(!root) return;
   var en=root.getAttribute('data-lang')==='en';
   var F=document.getElementById('dc-form');
-  var V={cxr:0.1,dental:0.01,mammo:0.4,dxa:0.001,headct:2,ldct:1.5,chestct:7,abdct:9,petct:15,fl_long:0.15,fl_mid:0.03,fl_short:0.01,smoke:0.36};
+  var V={cxr:0.1,dental:0.025,mammo:0.3,dxa:0.001,headct:1.6,ldct:1.5,chestct:7,abdct:9,petct:15,fl_long:0.15,fl_mid:0.03,fl_short:0.01,smoke:0.36};
   var T=en?{
     nat:'Natural background',med:'Medical imaging',fly:'Flights',life:'Lifestyle',
     noadd:'No extra dose entered yet. Everything above comes from natural background radiation.',

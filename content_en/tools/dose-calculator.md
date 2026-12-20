@@ -1,7 +1,8 @@
 ---
 title: "Annual Radiation Dose Calculator — CT scans, X-rays and flights in one number"
 date: 2026-10-12T11:00:00+09:00
-dataAsOf: "2026-10-12"
+lastmod: 2026-12-20T15:00:00+09:00
+dataAsOf: "2026-12-20"
 description: "Enter your CT scans, X-rays, flights and smoking for the past year and get your estimated annual radiation dose in millisieverts, compared with natural background and dose limits. A free tool built from official reference values by a writer trained in nuclear engineering and radiation science."
 tags: ["radiation dose", "calculator", "CT", "mSv", "cosmic radiation"]
 ---
@@ -12,15 +13,17 @@ Two CT scans this year and a trip to the United States: how much radiation is th
 
 ## Values used in the calculation
 
-Every figure is a **typical effective dose** for one exam or one trip. Your actual dose can be half or double these values depending on the machine, the protocol and your body size (values as of October 2026).
+Every figure is a **typical effective dose** for one exam or one trip. Your actual dose can be half or double these values depending on the machine, the protocol and your body size (values as of December 20, 2026).
 
 | Item | Dose per exam | Source |
 |---|---|---|
 | Chest X-ray | ~0.1 mSv | Korea Disease Control and Prevention Agency (KDCA) |
-| Dental panoramic | ~0.01 mSv | RadiologyInfo (ACR/RSNA) |
-| Mammography | ~0.4 mSv | RadiologyInfo (ACR/RSNA) |
+| Dental panoramic | ~0.025 mSv | RadiologyInfo (ACR/RSNA) |
+| Mammography | ~0.3 mSv | RadiologyInfo (ACR/RSNA), screening digital mammography 0.28 mSv |
 | Bone density (DXA) | ~0.001 mSv | ARPANSA |
-| Head CT | ~2 mSv | RadiologyInfo (ACR/RSNA) |
+| Head CT | ~1.6 mSv | RadiologyInfo (ACR/RSNA), CT of the brain |
+
+> **Correction, December 20, 2026** — The first version (October 12) used 0.01 mSv for a dental panoramic X-ray, 0.4 mSv for mammography and 2 mSv for a head CT. Rechecking the RadiologyInfo table we cite (reviewed April 2025) gave 0.025, 0.28 and 1.6 mSv. The calculator and this table now use those values. The panoramic figure is 2.5 times the old one but still about three days of natural background.
 | Low-dose lung CT | ~1–2 mSv | KDCA, national lung screening programme |
 | Chest CT | ~7 mSv | KDCA |
 | Abdomen/pelvis CT | ~8–10 mSv | KDCA |
@@ -49,4 +52,4 @@ If the calculator returns a large number, CT scans are almost certainly the reas
 
 ---
 
-*Sources: KDCA medical radiation safety guidance; RadiologyInfo 'Radiation Dose' (ACR/RSNA, 2024); ARPANSA 'Ionising radiation and health'; UNSCEAR 2008 Report (world average 2.4 mSv); ICRP Publication 103; NCRP Report 160 (2009); BfS data on natural radionuclides in food; Korean Act on Safety Management of Radiation Around Living Environments (aircrew 6 mSv/yr)*
+*Sources: KDCA medical radiation safety guidance; RadiologyInfo 'Radiation Dose' (ACR/RSNA, reviewed April 2025); ARPANSA 'Ionising radiation and health'; UNSCEAR 2008 Report (world average 2.4 mSv); ICRP Publication 103; NCRP Report 160 (2009); BfS data on natural radionuclides in food; Korean Act on Safety Management of Radiation Around Living Environments (aircrew 6 mSv/yr)*
