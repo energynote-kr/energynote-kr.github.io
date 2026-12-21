@@ -1,101 +1,103 @@
 ---
-title: "Korea is asking whether to build more reactors — what the September 2026 public deliberation is really about"
+title: "South Korea nuclear share 2040: citizen panel backs 30–50%. How many new reactors is that?"
 date: 2026-09-03T12:30:00+09:00
-dataAsOf: "2026-09-22"
+lastmod: 2026-12-21T15:00:00+09:00
+dataAsOf: "2026-12-21"
 categories: ["Nuclear & Energy"]
-tags: ["Korea", "new nuclear", "public deliberation", "12th Basic Plan", "spent fuel"]
-description: "Korea's two new large reactors and one SMR are already decided. The September–December 2026 deliberation asks what role nuclear should play for 2040 — here are both sides."
+tags: ["Korea", "new nuclear", "public deliberation", "12th Basic Plan", "nuclear share"]
+description: "South Korea's nuclear deliberation ended on December 17, 2026 with a 30–50% share for 2040 and no reactor count. We work out what it implies, and what comes next."
 ---
 
-Nineteen reactors' worth of extra electricity demand, and it showed up on a single forecast in four months.
+At least 30 percent, but under 50. That is the share of South Korea's 2040 electricity that a government-appointed committee, after a deliberation by 319 citizens, recommended for nuclear power on December 17, 2026. Nuclear supplied 31 percent in 2025 and the current plan has it at 35.2 percent in 2038, so the range covers everything from holding today's share to a very large expansion.
 
-On August 20, 2026, in a National Assembly office building in Seoul, the committee drafting Korea's next 15-year power plan put that new number on the table. Peak electricity demand in 2040 is now forecast at **158.4–165.0 GW**, up from the 131.8–138.2 GW the same committee had forecast in April. The gap is about 27 GW, the output of nineteen large reactors of 1.4 GW each.
-
-Holding that number, the Ministry of Climate, Energy and Environment starts a citizen-jury deliberation in September on one question: what role should nuclear play? I work in the nuclear field, but this article does not argue a side. It puts the arguments for and against on the same scale and reports what each one weighs.
+Korean news reports split accordingly: up to 12 new reactors, four or five, anywhere from zero to 13. The committee itself named no number. This article shows where those figures come from, then puts the arguments for and against on the same scale.
 
 > **Key takeaways**
-> - The two large reactors and one small modular reactor (SMR) in Korea's 11th Basic Plan are already decided, with candidate sites chosen in June 2026. The September–December deliberation asks what role nuclear should play in the 12th Basic Plan, which runs to 2040 — not a specific number of additional units.
-> - The case for building more rests on carbon-free baseload, the 2040 demand re-forecast, the low cost of the existing fleet and a supply chain that is still running. The case for caution rests on new-build cost overruns abroad, the absence of a spent-fuel repository, local acceptance and the falling price of solar and storage.
-> - Korea's 2017 deliberation on two half-built reactors used a 471-citizen jury and took three months. The January 2026 process took two forums and a phone poll. On September 22 the government confirmed the new round will also use a citizen jury, run by an 11-member deliberation committee over about three months, though it will not decide how many reactors to add.
+> - If 2040 demand reaches 750 TWh or more, the committee recommends a nuclear share of at least 30 but under 50 percent. Below that, it recommends centering on 30–40 percent while also considering less than 30.
+> - No reactor count or capacity was recommended. Press estimates are simple arithmetic, and the answer changes with the denominator.
+> - Two large reactors and one small modular reactor (SMR) from the 11th Basic Plan were already decided. Whether more are added should show in the government draft of the 12th plan, promised for early to mid January 2027.
 
 ## 1. The plan behind the question
 
-Korea decides what power plants to build through a single document, and the deliberation only makes sense once you know how that document works.
+Korea decides what power plants to build through a single document, the **Basic Plan for Long-term Electricity Supply and Demand**. It covers 15 years and is revised roughly every two. A reactor that is not in the plan does not get built.
 
-- **Basic Plan for Long-term Electricity Supply and Demand.** A rolling 15-year plan, revised roughly every two years, that sets the national demand forecast and the generation mix to meet it. A reactor that is not in the plan does not get built; a reactor that is in the plan still needs a site, licenses and a budget.
-- **The 11th Basic Plan** was confirmed in February 2025. It includes **two new large reactors** (2.8 GW combined, targeted for 2037–38) and **one SMR** (0.7 GW, targeted for 2035–36).
-- **The 12th Basic Plan** is now being drafted. It extends the horizon to 2040, and the demand re-forecast of August 20 is its starting point. On September 22 the ministry reported a public-deliberation plan to the Cabinet: an 11-member committee (including a neutral chair, with no nuclear-industry stakeholders) will run about three months of deliberation by a representative citizen jury. Because that process needs to feed into the plan, the government draft was pushed back from October to December, ahead of confirmation during the regular parliamentary session that runs to December.
-- **Ministry of Climate, Energy and Environment** is the new owner of the plan. It was created in October 2025 by merging the environment ministry with the energy functions of the former Ministry of Trade, Industry and Energy (MOTIE), so this is its first Basic Plan.
-- **KHNP** (Korea Hydro & Nuclear Power) is the state utility that operates all of Korea's reactors and would build any new ones. **KEPCO** (Korea Electric Power Corporation), its parent, is the near-monopoly buyer and seller of electricity. **NSSC** (Nuclear Safety and Security Commission) is the independent regulator that licenses reactors; it plays no part in deciding how many to build.
+- **The 11th plan** was confirmed in February 2025. It includes two new large reactors (2.8 GW combined, targeted for 2037–38) and one SMR (0.7 GW, targeted for 2035–36). In June 2026 the state utility KHNP (Korea Hydro & Nuclear Power) picked Yeongdeok County for the large units and Gijang County in Busan for the SMR.
+- **The 12th plan** runs to 2040 and is still being drafted. In August its drafting committee raised the 2040 peak forecast to **158.4–165.0 GW**, about 27 GW above its April figure.
+- **The Ministry of Climate, Energy and Environment**, created in October 2025, owns the plan. It put nuclear's future role to a public deliberation on September 22, which pushed the draft back from October.
 
-## 2. What has already been decided
+## 2. What the citizen panel said
 
-A common misreading, in Korea as much as abroad, is that the autumn deliberation will decide the fate of the two new reactors. It will not.
+The committee was launched on October 2. A base survey of 15,136 people supplied the panel, which met in Cheonan, south of Seoul, on December 11–13. The 319 participants split like this on the 2040 share:
 
-The government reconfirmed the 11th Plan's two large units and one SMR in January 2026. It held two public forums, on December 30, 2025 and January 7, 2026, and commissioned polls of about 3,000 people in which **62–70 percent** supported going ahead with new construction.
+| Nuclear share in 2040 | Responses |
+|---|---|
+| Under 30% | 20.7% |
+| 30–40% | 32.3% |
+| 40–50% | 31.0% |
+| 50% or more | 16.0% |
 
-On January 26 it announced that the units would "proceed as planned." On June 17, KHNP's site selection committee chose **Yeongdeok County**, on the east coast in North Gyeongsang Province, as the candidate site for the two large reactors, and **Gijang County in Busan**, next to the existing Kori plant, for the SMR.
+Only 1.3 percentage points separate the two middle groups. The committee's chair said that was too little to choose one over the other, according to the Korean business daily Etoday. The wide range records a divided panel more than a consensus.
 
-So the real question for the September–December deliberation is narrower and larger at the same time: with 27 GW more demand forecast for 2040, should the 12th Plan write in additional reactors and SMRs beyond the three already committed? The government has said the deliberation itself will not settle a specific number, only nuclear's role among the alternatives. The decisions so far, and the ones still ahead (as of September 22, 2026):
+Asked about the years after 2041, 50.5 percent wanted the share held steady, 29.5 percent wanted it raised and 20.1 percent wanted it cut. And 88.4 percent said the share should be reviewed if conditions change. The committee also urged faster work on spent-fuel disposal and relief for the communities that host plants and power lines.
 
-| Date | Step | Status |
+## 3. Zero reactors or 13? Doing the arithmetic
+
+Start from the 11th plan. It puts nuclear output at 248.3 TWh in 2038, with the two large units and the SMR already counted. Divide any additional need by the yearly output of one 1.4 GW reactor, about 10.4 TWh at Korea's 2025 capacity factor of 84.6 percent, and you get a number of units.
+
+The catch is what the percentage applies to. Press estimates mostly multiplied it by 750 TWh of demand. But the plan states nuclear's share of **total generation**, which is larger: the 11th plan has 624.5 TWh of demand and 704.5 TWh of generation, a gap of nearly 13 percent. Grid losses and the power that plants use themselves are part of that gap.
+
+Apply the same ratio and 750 TWh of demand becomes roughly 846 TWh of generation. My own calculation, as of December 2026:
+
+| Nuclear share | Applied to 750 TWh demand | Applied to 846 TWh generation |
 |---|---|---|
-| Feb 2025 | 11th Basic Plan confirmed: 2 large units + 1 SMR | Done |
-| Dec 2025–Jan 2026 | Two public forums on the 11th Plan units (Dec 30, Jan 7) | Done |
-| Jan 26, 2026 | "Proceed as planned" (polls 62–70% in favor) | Done |
-| Jun 17, 2026 | KHNP names Yeongdeok (large units) and Gijang (SMR) | Done |
-| Aug 20, 2026 | 2040 demand re-forecast: 158.4–165.0 GW | Done |
-| Sept 22, 2026 | Public-deliberation plan (citizen jury, ~3 months) confirmed | Done |
-| Dec 2026 | Government draft of the 12th Plan (pushed back from October) | Ahead |
-| By Dec 2026 | Climate Response Commission and Assembly reports; plan confirmed | Ahead |
+| 30% | None | About 0.5 unit |
+| 40% | About 5 units | About 9 units |
+| 50% | About 12 units | About 17 units |
 
-The answer will shape the electricity bills Koreans pay in 2040; the same demand forecast is also what is driving the [data-center grid debate](/en/posts/datacenter-grid-bottleneck/).
+This is arithmetic, not a forecast. Reports of the recommendation do not define the 750 TWh or the denominator, so I followed the 11th plan and treated 750 TWh as consumption. Losses from pumped hydro and batteries could change the ratio. At the 80.5 percent capacity factor reportedly used in the 11th plan, the 50 percent row becomes about 13 and 18 units.
 
-## 3. The case for building more
+The government's provisional August outlook for 2040 consumption is higher still, at 847.3–885.1 TWh. On the generation basis that gives roughly 4–5 units at 30 percent and 22–24 at 50 percent. The share moves the count most, but the demand forecast alone shifts it by four to seven units. And if existing reactors fail to win license extensions, the 248.3 TWh starting point falls.
 
-- **Carbon-free baseload.** Korea's reactors run at a capacity factor in the mid-80s regardless of weather (84.6 percent in 2025). As coal plants close, the options usually named for carrying nights and winters are nuclear and renewables backed by storage and pumped hydro. Gas fills the gap in between but leaves carbon behind.
-- **The 2040 demand.** The re-forecast raised semiconductor clusters to 24.6 GW (from 4 GW in April) and AI data centers to 11.9 GW (from 4 GW). Critics call the numbers inflated. If the forecast errs the other way, the price is blackouts or expensive imported gas.
-- **Low settlement prices.** In 2025 the Korea Power Exchange (KPX, which runs the wholesale market) settled nuclear output at about KRW 79 per kWh (about 5.9 US cents) against KRW 158 (about 11.7 cents) for gas. A larger nuclear share lowers KEPCO's average purchase cost.
-- **A supply chain that is still alive.** Shin-Hanul units 3 and 4 are under construction, so Korea's design, heavy-forging and construction ecosystem is busy. The cost of reviving a supply chain that has gone cold is something the United States and Europe have already paid.
+The four-to-five figure comes from Seoul Economic Daily, which kept the 11th plan's 35.2 percent share and raised only demand to 750 TWh. Different assumptions, different answers.
 
-![A balance scale holding four arguments for building more reactors and four arguments for caution, with a timeline from the September 2026 deliberation to completion in the late 2030s](/images/new-reactor-debate-scale-en.svg)
+## 4. The case for building more
 
-## 4. The case for caution
+- **Carbon-free baseload.** Korea's reactors ran at 84.6 percent of capacity in 2025 regardless of weather. As coal plants close, the options usually named for nights and winters are nuclear, and renewables backed by storage and pumped hydro.
+- **The 2040 demand.** The August forecast includes 24.6 GW for semiconductor clusters and 11.9 GW for AI data centers, the same numbers behind the [data-center grid debate](/en/posts/datacenter-grid-bottleneck/). Critics call them inflated, and in October the climate and energy minister told lawmakers that vague data-center demand could not all go into the plan, according to Financial News. If the forecast errs the other way, the price is blackouts or expensive imported gas.
+- **Low settlement prices.** In 2025 the Korea Power Exchange settled nuclear output at about KRW 79 per kWh (about 5.9 US cents) against KRW 158 (about 11.7 cents) for gas.
+- **A supply chain that is still alive.** Shin-Hanul units 3 and 4 are under construction, so design, heavy-forging and construction firms are busy.
 
-- **Construction cost and schedule.** The KRW 79 figure describes reactors whose construction cost has long been paid off. For a new plant, construction cost goes straight into the price of power, and the budget for Shin-Hanul 3 and 4 alone is about KRW 12.3 trillion (about $9.1 billion). Vogtle 3 and 4 in the United States were planned at about $14 billion with completion in 2016–17 and ended above $30 billion in 2023–24; Flamanville 3 in France went from EUR 3.3 billion to about EUR 13 billion and twelve years late. Korea has built its recent units close to budget, though Shin-Kori 3 and 4 ran years late after a scandal over forged component test certificates; a plan cannot guarantee which record a new site repeats.
-- **No repository.** Korea has no site for a final spent-fuel repository. The special act passed in 2025 targets interim storage by 2050 and a disposal facility by 2060; see our [survey of the world's repositories](/en/posts/world-repositories/) and [our Korean explainer on how much waste Korea holds](/posts/nuclear-waste-volume/) (in Korean). Managing the existing fleet's fuel already stretches into the 22nd century, and new reactors add volume and time to that.
-- **Siting and local acceptance.** In Yeongdeok, 86 percent of residents supported hosting the plant in a local survey. But in the national survey by the Korea Energy Information Culture Agency, a state-funded public information body, for the fourth quarter of 2025, only **49.9 percent** agreed to a reactor "in the area where I live" (56.3 percent in the same agency's June 2026 survey). National support and local acceptance are different questions.
-- **Cheaper solar and storage, and a clogged grid.** The price cap in Korea's fixed-price solar auction for the first half of 2026 was about KRW 148 per kWh (about 11 cents), down 5 percent in a year, and bids in the central contract market for battery storage fell from the KRW 30s to the KRW 20s per kWh (roughly 2 cents). The constraint is transmission. Half of all renewable curtailment in January–May 2026 happened in Honam, the southwestern region with the densest solar, and new solar there gets grid access only in stages through 2031 — constraints reactors on the east coast share.
+![A balance scale holding four arguments for building more reactors and four arguments for caution, with a timeline from the December 2026 recommendation to completion in the late 2030s](/images/new-reactor-debate-scale-en.svg)
 
-## 5. How Korea asked the question in 2017, and how it asked in 2026
+## 5. The case for caution
 
-The reference point is the 2017 deliberation on Shin-Kori units 5 and 6, two reactors that were already under construction when a new government paused them. A commission chaired by Kim Ji-hyung was launched on July 24, 2017. It phoned about 20,000 people, drew a 500-person citizen panel from them, and **471 of those citizens completed a month of study and a three-day residential debate before answering on October 20: 59.5 percent to resume construction, 40.5 percent to stop**.
+- **Construction cost and schedule.** The KRW 79 figure describes reactors whose construction cost has largely been paid off. Shin-Hanul 3 and 4 alone are budgeted at about KRW 12.3 trillion (about $9.1 billion). Vogtle 3 and 4 in the United States went from about $14 billion to above $30 billion, and Flamanville 3 in France from EUR 3.3 billion to about EUR 13 billion. Korea has built its recent units close to budget, though Shin-Kori 3 and 4 ran years late after a scandal over forged component certificates.
+- **No repository.** Korea has no site for a final spent-fuel repository. A 2025 act targets interim storage by 2050 and disposal by 2060; our [survey of the world's repositories](/en/posts/world-repositories/) shows how long that takes elsewhere.
+- **Siting and local acceptance.** In Yeongdeok, 86 percent of respondents in a county poll supported hosting the plant. In a national survey by the Korea Energy Information Culture Agency in June 2026, only 56.3 percent agreed to a reactor "in the area where I live."
+- **Cheaper solar and storage, and a clogged grid.** The price cap in Korea's fixed-price solar auction fell 5 percent in a year to about KRW 148 per kWh (about 11 cents) in the first 2026 round, announced in July. Transmission is the constraint, and it binds east-coast reactors as well as southwestern solar.
 
-The same panel also backed reducing nuclear's share of the mix over time, 53.2 percent. Supporters and opponents had read the same material in the same room.
+## 6. How much weight can the result carry?
 
-The January 2026 process, by contrast, was two forums and a telephone and automated-response poll. Korean environmental groups criticized it for providing too little information and for questions that leaned toward one answer. On September 22 the government confirmed the new round will look more like 2017 than January: a representative citizen jury studies and debates nuclear's role, then answers before-and-after surveys, over about three months. Minister Kim Sung-hwan drew one boundary, however: how many reactors to add "may not fall within the deliberation committee's scope," so this round covers nuclear's role among several alternatives for future demand, not a number. The differences, side by side:
+Korea's 2017 deliberation had a clear question: finish two half-built reactors or stop. A 471-citizen panel voted 59.5 percent to resume. This time the question was a percentage 14 years away, and the answer came back blurred.
 
-| Item | 2017 Shin-Kori 5&6 | Jan 2026 | Sept–Dec 2026 |
-|---|---|---|---|
-| Question | Resume two half-built units? | Keep the 11th Plan's 2 + 1 units? | Nuclear's role in the 2040 mix (not a specific number) |
-| Method | 471-citizen jury, deliberation | Two forums, poll of ~3,000 | Citizen jury, ~11-member committee |
-| Duration | About three months | Under a month | About three months |
-| Result | Resume 59.5% / stop 40.5% | 62–70% in favor; proceed | Ahead |
+The process was rough as well. Three experts from the pro-expansion side walked out on November 23 and returned on December 8; two days later one expert from the reduction side said they were leaving, and the sessions went ahead with that side's remaining two, the Korean outlet New Daily reported. The two camps' own proposals for 2040 were 39–48 percent and 16–25 percent. They do not overlap.
 
-The credibility of the result will still rest on whether the participants read the eight arguments above **from the same set of materials**.
+The panel's makeup is disputed too. Support for expansion was 48.3 percent in the base survey but 54.5 percent among the panel, and 104 participants (32.6 percent) said they had read less than half of the briefing book. The committee said reweighting the answers changed them by only about one percentage point, according to Segye Ilbo.
 
-## 6. The author's scale
+Both sides criticized the outcome. Energy Justice Actions, a civic group, said the range is too wide to mean much. The Korean Nuclear Society said three months had gone into a question that was already answered, delaying the plan (both reported by Newsis).
 
-I will not say which side is heavier. What I will say is this: a reactor takes about twelve years from decision to grid, and renewables take about as long for the transmission lines to catch up. The 2017 deliberation took three months; the January 2026 decision took less than one.
+## 7. Where this goes next
 
-The cost that has actually grown is not the decision itself but **the years lost each time a new government reversed the last one, and construction starts and grid lines were pushed back with it**. Whether Korea builds more reactors or concentrates on solar, storage and wires, an answer by December that the next government does not overturn would be cheaper than either conclusion.
+Climate and energy minister Kim Sung-hwan has said the government draft will be settled by early to mid January 2027, followed by a report to the National Assembly and a public hearing. The minister also said the government would explain itself if it departs from the recommendation.
 
-**Where this goes next.** The dated events are the roughly three-month citizen-jury deliberation that started September 22, the now-December draft of the 12th Plan, and its confirmation before the Assembly session ends in December. Watch two things in the draft: whether it writes in reactors beyond the 2 + 1 already committed, and whether it names a deliberation format that both sides can accept. Beyond that, the 11th Plan's SMR is targeted for 2035–36 and its two large units for 2037–38; anything added by the 12th Plan would come after that.
+When the draft appears, look at two lines before the reactor count: target demand for 2040 and total generation. As the table shows, the same share can mean a very different number of reactors depending on them. Then check how many license extensions it assumes for existing units.
 
-**Industry note.** More reactors would engage Doosan Enerbility (KRX: 034020), the reactor-vessel manufacturer, KEPCO E&C (KRX: 052690) for design and Hyundai E&C (KRX: 000720) for construction; see [our Korean guide to nuclear stocks](/posts/nuclear-stocks-guide/) (in Korean). A solar-and-storage path would engage LG Energy Solution (KRX: 373220), Samsung SDI (KRX: 006400) and Hanwha Solutions (KRX: 009830). Either way the evening peak through the mid-2030s is likely met by gas, Korea Gas Corporation's (KRX: 036460) business. A Basic Plan entry is not an order, and a 15-year plan is revised many times.
+I studied nuclear engineering, and I will not say which side of the scale is heavier. But I read this recommendation less as an answer than as a formula handed to the government. A reactor takes about twelve years from decision to grid, so a decision the next government reverses costs time on either path.
+
+**Industry note.** More reactors would engage Doosan Enerbility (KRX: 034020) for major components, KEPCO E&C (KRX: 052690) for design and Hyundai E&C (KRX: 000720) for construction. A solar-and-storage path would engage LG Energy Solution (KRX: 373220), Samsung SDI (KRX: 006400) and Hanwha Solutions (KRX: 009830). The recommendation contains no reactor count, and a Basic Plan entry is not an order.
 
 > This section is provided to help understand the industry and is not a recommendation to buy or sell any security. Investment decisions and their consequences are the reader's own.
 
 ---
 
-*Sources: Ministry of Climate, Energy and Environment and the 12th Basic Plan general committee, fifth public policy forum (August 20, 2026); Ministry of Climate, Energy and Environment, public-deliberation plan reported to the Cabinet (September 22, 2026); Ministry of Trade, Industry and Energy, 11th Basic Plan for Long-term Electricity Supply and Demand (February 2025); Ministry of Climate, Energy and Environment, results of the new-reactor public opinion polls (January 2026); Korea Hydro & Nuclear Power, new-reactor site selection (June 17, 2026); Shin-Kori 5&6 Public Deliberation Commission, final result via Korea Policy Briefing (October 2017); Korea Power Exchange, 2025 Electricity Market Statistics; Special Act on High-Level Radioactive Waste Management (2025); first-half 2026 solar fixed-price contract auction notice; Korea Energy Information Culture Agency, national energy awareness survey (Q4 2025 and June 2026); Korea Hydro & Nuclear Power 2026 business report (2025 capacity factor); Georgia Power and EDF disclosures on Vogtle 3&4 and Flamanville 3 (rounded).*
+*Sources: Reports on the nuclear deliberation committee's recommendation (Etoday, Segye Ilbo, Seoul Economic Daily, Aju Business Daily, December 17, 2026; Newsis, December 18, 2026); New Daily on the expert walkouts (December 10, 2026); Segye Ilbo on the panel's makeup (December 18, 2026); Financial News on data-center demand (October 26, 2026); 11th Basic Plan, 2038 generation by source (table in a Shin & Kim newsletter, March 2025); 12th Basic Plan general committee policy forum (August 20, 2026) and Newsis on the 2040 consumption outlook (August 27, 2026); Korea Hydro & Nuclear Power, site selection (June 2026) and 2026 business report; Shin-Kori 5&6 Public Deliberation Commission, final result (October 2017); Korea Power Exchange, 2025 Electricity Market Statistics; Special Act on High-Level Radioactive Waste Management (2025); first-half 2026 solar auction notice; Korea Energy Information Culture Agency survey (June 2026); Georgia Power and EDF disclosures on Vogtle 3&4 and Flamanville 3 (rounded).*
