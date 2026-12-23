@@ -1,7 +1,7 @@
 ---
 title: "Reprocess or bury? The world map of spent-fuel policy, and why Korea can't decide"
 date: 2026-09-03T12:30:00+09:00
-lastmod: 2026-11-12T15:30:00+09:00
+lastmod: 2026-12-23T14:00:00+09:00
 dataAsOf: "2026-09-03"
 categories: ["Nuclear & Energy"]
 tags: ["spent fuel", "reprocessing", "pyroprocessing", "high-level waste"]
@@ -14,7 +14,7 @@ There are only two real destinations. **Reprocessing** dissolves the fuel and pu
 
 Every nuclear country has, sooner or later, picked one. South Korea, which operates the world's sixth-largest fleet of operable reactors, has spent decades picking neither.
 
-I work in nuclear and radiation in Korea, and the "undecided" label on my own country comes up in every conversation about waste. This article lays out the two roads, who is on which, and the three constraints that keep Korea parked at the junction.
+I studied nuclear engineering and radiation science in Korea, and the "undecided" label on my own country comes up in almost every conversation I have about waste. This article lays out the two roads, who is on which, and the three constraints that keep Korea parked at the junction.
 
 > **Key takeaways**
 > - Reprocessing wins on resource reuse and high-level waste volume; direct disposal wins on cost and proliferation risk. Neither is a settled "right answer."

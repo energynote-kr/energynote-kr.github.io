@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 496" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">부위별 CT 1회 방사선량(두부 약 1.6, 저선량 폐 1~2, 흉부 약 7, 복부·골반 8~10, 조영 전후 2회 복부·골반 16~20, PET-CT 10~25mSv)을 한국 자연방사선 연 3mSv 기준선과 비교한 가로 막대 그림</title>
+  <rect x="0" y="0" width="720" height="496" fill="#f8faf9"/>
+
+  <text x="20" y="32" font-size="18" font-weight="700" fill="#1f2937">CT 한 번에 받는 방사선량, 부위별로 보면</text>
+  <text x="20" y="54" font-size="13" fill="#6b7280">성인 1회 유효선량(mSv) · 막대 길이는 선량에 비례(1mSv = 12px)</text>
+
+  <!-- 눈금선: x = 200 + 12 × mSv -->
+  <line x1="320" y1="92" x2="320" y2="356" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="440" y1="92" x2="440" y2="356" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="560" y1="92" x2="560" y2="356" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="680" y1="92" x2="680" y2="356" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- 자연방사선 연 3mSv 기준선 (x = 236) -->
+  <line x1="236" y1="88" x2="236" y2="356" stroke="#f5a623" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="236" y="80" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">자연방사선 1년(한국) 약 3mSv</text>
+
+  <!-- 1. 두부 CT 1.6 -->
+  <text x="20" y="116" font-size="14" fill="#1f2937">두부 CT</text>
+  <rect x="200" y="100" width="19.2" height="22" rx="3" fill="#0b6e4f"/>
+  <text x="246" y="116" font-size="13" font-weight="700" fill="#0b6e4f">약 1.6mSv · 약 6개월치</text>
+
+  <!-- 2. 저선량 폐 CT 1~2 -->
+  <text x="20" y="160" font-size="14" fill="#1f2937">저선량 폐 CT</text>
+  <rect x="200" y="144" width="12" height="22" rx="3" fill="#0b6e4f"/>
+  <rect x="212" y="144" width="12" height="22" fill="#0b6e4f" fill-opacity="0.35"/>
+  <text x="246" y="160" font-size="13" font-weight="700" fill="#0b6e4f">약 1~2mSv · 4~8개월치</text>
+
+  <!-- 3. 흉부 CT 7 -->
+  <text x="20" y="204" font-size="14" fill="#1f2937">흉부 CT</text>
+  <rect x="200" y="188" width="84" height="22" rx="3" fill="#0b6e4f"/>
+  <text x="292" y="204" font-size="13" font-weight="700" fill="#0b6e4f">약 7mSv · 약 2년 4개월치</text>
+
+  <!-- 4. 복부·골반 CT 8~10 -->
+  <text x="20" y="248" font-size="14" fill="#1f2937">복부·골반 CT</text>
+  <rect x="200" y="232" width="96" height="22" rx="3" fill="#0b6e4f"/>
+  <rect x="296" y="232" width="24" height="22" fill="#0b6e4f" fill-opacity="0.35"/>
+  <text x="328" y="248" font-size="13" font-weight="700" fill="#0b6e4f">약 8~10mSv · 약 3년치</text>
+
+  <!-- 5. 복부·골반 CT 조영 전·후 2회 16~20 -->
+  <text x="20" y="283" font-size="14" fill="#1f2937">복부·골반 CT</text>
+  <text x="20" y="300" font-size="12" fill="#6b7280">조영 전·후 2회</text>
+  <rect x="200" y="276" width="192" height="22" rx="3" fill="#f5a623"/>
+  <rect x="392" y="276" width="48" height="22" fill="#f5a623" fill-opacity="0.4"/>
+  <text x="448" y="292" font-size="13" font-weight="700" fill="#1f2937">약 16~20mSv (위상 수만큼 증가)</text>
+
+  <!-- 6. PET-CT 10~25 -->
+  <text x="20" y="336" font-size="14" fill="#1f2937">PET-CT</text>
+  <rect x="200" y="320" width="120" height="22" rx="3" fill="#0b6e4f"/>
+  <rect x="320" y="320" width="180" height="22" fill="#0b6e4f" fill-opacity="0.35"/>
+  <text x="508" y="336" font-size="13" font-weight="700" fill="#0b6e4f">약 10~25mSv · 3~8년치</text>
+
+  <!-- 축 -->
+  <line x1="200" y1="356" x2="680" y2="356" stroke="#6b7280" stroke-width="1"/>
+  <text x="200" y="374" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="320" y="374" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="440" y="374" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
+  <text x="560" y="374" font-size="12" fill="#6b7280" text-anchor="middle">30</text>
+  <text x="680" y="374" font-size="12" fill="#6b7280" text-anchor="middle">40mSv</text>
+
+  <!-- 범례 -->
+  <rect x="20" y="392" width="16" height="12" rx="2" fill="#0b6e4f"/>
+  <text x="42" y="403" font-size="12" fill="#1f2937">대표값(범위면 하한까지)</text>
+  <rect x="230" y="392" width="16" height="12" fill="#0b6e4f" fill-opacity="0.35"/>
+  <text x="252" y="403" font-size="12" fill="#1f2937">범위 상한까지</text>
+  <rect x="380" y="392" width="16" height="12" rx="2" fill="#f5a623"/>
+  <text x="402" y="403" font-size="12" fill="#1f2937">다중 위상 예시(8~10mSv × 2, 필자 계산)</text>
+  <text x="20" y="426" font-size="12" fill="#6b7280">'○○치'는 한국인 연간 자연방사선 약 3mSv로 나눈 값입니다.</text>
+
+  <!-- 출처 -->
+  <text x="20" y="452" font-size="11" fill="#6b7280">자료: 에너지노트 피폭량 계산기 기준값(2026.12.20 정정판),</text>
+  <text x="20" y="467" font-size="11" fill="#6b7280">RadiologyInfo(ACR·RSNA, 2025.4 검토판, 조영 전·후 2회 시 약 2배)</text>
+  <text x="20" y="482" font-size="11" fill="#6b7280">성인 평균값이며 장비·체격·촬영 범위에 따라 달라집니다. 2026년 12월 23일 기준.</text>
+</svg>
