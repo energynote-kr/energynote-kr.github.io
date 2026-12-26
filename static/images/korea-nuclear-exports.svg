@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 516" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
-  <title id="t">한국 원전 수출 사업을 협의·입찰·계약·건설·운영 5단계 트랙에 놓은 그림(2026년 9월 기준): 바라카는 운영, 두코바니는 계약, 사우디는 입찰, 베트남·튀르키예·필리핀은 협의 단계이고, 5개 사업은 철수 또는 탈락으로 표시</title>
+  <title id="t">한국 원전 수출 사업을 협의·입찰·계약·건설·운영 5단계 트랙에 놓은 그림(2026년 12월 기준): 바라카는 운영, 두코바니는 계약, 사우디는 입찰, 베트남·튀르키예·필리핀은 협의 단계이고, 5개 사업은 철수 또는 탈락으로 표시</title>
   <style>
     .title { font-size: 17px; font-weight: 800; fill: #1f2937; }
     .sub { font-size: 11px; fill: #6b7280; }
@@ -11,7 +11,7 @@
     .note { font-size: 11px; fill: #1f2937; }
   </style>
   <rect x="0" y="0" width="760" height="516" fill="#f8faf9"/>
-  <text x="20" y="30" class="title">한국 원전 수출, 단계별 현재 위치 — 2026년 9월</text>
+  <text x="20" y="30" class="title">한국 원전 수출, 단계별 현재 위치 — 2026년 12월</text>
   <text x="20" y="48" class="sub">각 사업은 실제로 도달한 마지막 단계에 놓았습니다 · 양해각서는 '협의', 서명된 EPC 계약은 '계약'</text>
 
   <!-- Legend -->
@@ -46,7 +46,7 @@
   <!-- Row 2: Dukovany (y=142) -->
   <rect x="12" y="142" width="724" height="30" rx="6" fill="#ffffff" stroke="#e5e7eb"/>
   <text x="20" y="155" class="row">체코 · 두코바니 5·6호기</text>
-  <text x="20" y="167" class="row2">APR1000 2기 · 한수원 주계약 · EU 예비검토 통과</text>
+  <text x="20" y="167" class="row2">APR1000 2기 · 한수원 주계약 · EU 국가보조 승인</text>
   <rect x="262" y="146" width="84" height="22" rx="11" fill="#0b6e4f"/>
   <rect x="358" y="146" width="84" height="22" rx="11" fill="#0b6e4f"/>
   <rect x="454" y="146" width="84" height="22" rx="11" fill="#f5a623"/>
@@ -81,7 +81,7 @@
   <!-- Row 5: Vietnam (y=244) -->
   <rect x="12" y="244" width="724" height="30" rx="6" fill="#e3f2ec"/>
   <text x="20" y="257" class="row">베트남 · 닌투언 2</text>
-  <text x="20" y="269" class="row2">한전-페트로베트남 MOU · 3분기 파트너 선정 예고</text>
+  <text x="20" y="269" class="row2">한전-페트로베트남 MOU · 파트너 공식 발표 없음</text>
   <rect x="262" y="248" width="84" height="22" rx="11" fill="#f5a623"/>
   <text x="304" y="263" class="chip" text-anchor="middle" fill="#1f2937">MOU 2025~26</text>
   <rect x="358" y="248" width="84" height="22" rx="11" fill="#ffffff" stroke="#c4c9d1"/>
@@ -136,5 +136,5 @@
   <text x="24" y="465" class="note">보도된 웨스팅하우스 합의 조건(양사 미확인)은 북미·영국·일본과 체코를 뺀 EU를 제외합니다.</text>
   <text x="24" y="481" class="note">유럽 4건 철수는 2025년 1월 합의 전후(2024년 말~2025.8), 카자흐스탄은 입찰 탈락. SMR 양해각서는 표시하지 않았습니다.</text>
 
-  <text x="20" y="506" class="sub">2026년 9월 기준 · 출처: ENEC, 한수원, 웨스팅하우스, 체코 산업부, EC, WNA · EPC = 설계·조달·시공</text>
+  <text x="20" y="506" class="sub">2026년 12월 26일 기준 · 출처: ENEC, 한수원, 웨스팅하우스, 체코 산업부, EC, WNA · EPC = 설계·조달·시공</text>
 </svg>
