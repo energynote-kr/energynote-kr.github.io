@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">Radiant 칼레이도스 마이크로원자로의 DOME 5단계 시험 진행 상황과 마이크로원자로·SMR·대형 원전의 전기출력 규모 비교</title>
+  <rect x="0" y="0" width="720" height="500" fill="#f8faf9"/>
+
+  <text x="20" y="32" font-size="18" font-weight="800" fill="#1f2937">칼레이도스 마이크로원자로: 임계는 5단계 중 2단계</text>
+  <text x="20" y="54" font-size="12" fill="#6b7280">영출력 임계(2026.12.16)는 노심 계산을 확인한 단계입니다. 출력·열 제거·장시간 운전은 아직 남았습니다</text>
+
+  <!-- 패널 1: 5단계 -->
+  <rect x="20" y="70" width="680" height="200" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="36" y="96" font-size="14" font-weight="800" fill="#1f2937">① DOME 시험 5단계 (2026년 12월 28일 기준)</text>
+
+  <!-- 1단계 -->
+  <rect x="36" y="110" width="120" height="104" rx="6" fill="#d1e7de"/>
+  <text x="48" y="132" font-size="13" font-weight="800" fill="#0b6e4f">1단계 · 완료</text>
+  <text x="48" y="156" font-size="12" fill="#1f2937">임계 전 단계</text>
+  <text x="48" y="174" font-size="12" fill="#1f2937">(세부 미공개)</text>
+
+  <!-- 2단계 -->
+  <rect x="166" y="110" width="120" height="104" rx="6" fill="#0b6e4f"/>
+  <text x="178" y="132" font-size="13" font-weight="800" style="fill:#fff">2단계 · 완료</text>
+  <text x="178" y="156" font-size="12" style="fill:#fff">영출력 임계</text>
+  <text x="178" y="174" font-size="12" style="fill:#fff">k = 1 도달</text>
+  <text x="178" y="198" font-size="12" font-weight="700" style="fill:#fff">2026.12.16</text>
+
+  <!-- 3단계 -->
+  <rect x="296" y="110" width="120" height="104" rx="6" fill="#ffffff" stroke="#f5a623" stroke-width="2"/>
+  <text x="308" y="132" font-size="13" font-weight="800" fill="#b45309">3단계</text>
+  <text x="308" y="156" font-size="12" fill="#1f2937">열출력 1MWt급</text>
+  <text x="308" y="174" font-size="12" fill="#1f2937">운전</text>
+  <text x="308" y="198" font-size="12" fill="#6b7280">착수 발표 대기</text>
+
+  <!-- 4단계 -->
+  <rect x="426" y="110" width="120" height="104" rx="6" fill="#ffffff" stroke="#f5a623" stroke-width="2"/>
+  <text x="438" y="132" font-size="13" font-weight="800" fill="#b45309">4단계</text>
+  <text x="438" y="156" font-size="12" fill="#1f2937">고출력</text>
+  <text x="438" y="174" font-size="12" fill="#1f2937">성능 시험</text>
+  <text x="438" y="198" font-size="12" fill="#6b7280">승인 한도 2.1MWt</text>
+
+  <!-- 5단계 -->
+  <rect x="556" y="110" width="128" height="104" rx="6" fill="#ffffff" stroke="#f5a623" stroke-width="2"/>
+  <text x="568" y="132" font-size="13" font-weight="800" fill="#b45309">5단계</text>
+  <text x="568" y="156" font-size="12" fill="#1f2937">150시간 이상</text>
+  <text x="568" y="174" font-size="12" fill="#1f2937">연속 전출력 운전</text>
+  <text x="568" y="198" font-size="12" fill="#6b7280">운전원 개입 없이</text>
+
+  <!-- 현재 위치 -->
+  <polygon points="226,220 218,232 234,232" fill="#f5a623"/>
+  <text x="244" y="232" font-size="12" font-weight="700" fill="#b45309">지금 여기: 2단계 완료, 3단계 착수 발표 전</text>
+  <text x="36" y="256" font-size="12" fill="#1f2937">DOME 사용 기간 2027년 2분기까지 확보 · DOME 시험은 열만 내고 전기는 만들지 않음</text>
+
+  <!-- 패널 2: 규모 비교 -->
+  <rect x="20" y="284" width="680" height="160" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="36" y="310" font-size="14" font-weight="800" fill="#1f2937">② 전기출력으로 본 규모 (1기 기준)</text>
+
+  <rect x="36" y="324" width="152" height="90" rx="6" fill="#0b6e4f"/>
+  <text x="48" y="346" font-size="13" font-weight="700" style="fill:#fff">칼레이도스</text>
+  <text x="48" y="374" font-size="20" font-weight="800" style="fill:#fff">약 1MWe</text>
+  <text x="48" y="398" font-size="12" style="fill:#fff">열 3~3.5MWt(보도별)</text>
+
+  <rect x="200" y="324" width="152" height="90" rx="6" fill="#e6f2ed"/>
+  <text x="212" y="346" font-size="13" font-weight="700" fill="#0b6e4f">마이크로원자로</text>
+  <text x="212" y="374" font-size="20" font-weight="800" fill="#1f2937">10MWe 이하</text>
+  <text x="212" y="398" font-size="12" fill="#6b7280">IAEA 분류</text>
+
+  <rect x="364" y="324" width="152" height="90" rx="6" fill="#e6f2ed"/>
+  <text x="376" y="346" font-size="13" font-weight="700" fill="#0b6e4f">SMR</text>
+  <text x="376" y="374" font-size="20" font-weight="800" fill="#1f2937">300MWe 이하</text>
+  <text x="376" y="398" font-size="12" fill="#6b7280">IAEA 분류</text>
+
+  <rect x="528" y="324" width="156" height="90" rx="6" fill="#f3f4f6"/>
+  <text x="540" y="346" font-size="13" font-weight="700" fill="#1f2937">대형 원전</text>
+  <text x="540" y="374" font-size="16" font-weight="800" fill="#1f2937">1,000~1,400MW</text>
+  <text x="540" y="398" font-size="12" fill="#6b7280">기존 경수로 1기</text>
+
+  <text x="36" y="434" font-size="12" fill="#1f2937">마이크로원자로는 SMR의 하위 갈래입니다. 상자 크기는 축척이 아닙니다</text>
+
+  <text x="20" y="472" font-size="10.5" fill="#6b7280">자료: 미국 에너지부 원자력국(2026.12.16), POWER·NEI Magazine·World Nuclear News(2026.12), IAEA 소형모듈원자로 주제 페이지.</text>
+  <text x="20" y="488" font-size="10.5" fill="#6b7280">단계 구분과 출력값은 보도 기준. 2026년 12월 28일 기준</text>
+</svg>
