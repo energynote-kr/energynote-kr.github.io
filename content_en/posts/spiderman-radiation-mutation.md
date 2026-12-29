@@ -1,11 +1,14 @@
 ---
-title: "Would a radioactive spider bite give you powers? A radiation-protection scorecard for Spider-Man"
+title: "Can a radioactive spider give you powers? What radiation really does (Spider-Man science)"
 date: 2026-09-05T23:56:00+09:00
+lastmod: 2026-12-29T15:00:00+09:00
 dataAsOf: "2026-09-02"
 categories: ["Radiation in Daily Life"]
 tags: ["Spider-Man", "radioactive spider", "mutation", "mutation breeding", "radiobiology"]
-description: "A radioactive spider bite made Spider-Man in 1962. What radiation really does to DNA, why a mutation cannot hand out powers, and the crops it actually built."
+description: "Can a radioactive spider bite give you powers? No. What radiation really does to DNA, why a mutation cannot hand out powers, and the crops it actually built."
 ---
+
+Can a radioactive spider give you powers? Short answer: no. A bite cannot deliver a meaningful radiation dose, it does not transfer spider genes, and radiation does not remodel a grown body; the damage it does is repaired, kills cells, or at worst raises cancer risk. The longer answer is more interesting, because radiation has in fact been used to build "super" organisms, just not the way the comics imagine.
 
 *Spider-Man: Brand New Day* swept Korean theaters in the summer of 2026, passing 8 million admissions and becoming the biggest hit of the Tom Holland series. Its origin story is older than most of its audience. In the 1962 comic, Amazing Fantasy #15, high-schooler Peter Parker is bitten at a science exhibit by a spider that had been **exposed to radioactivity**, and walks out with superpowers.
 
