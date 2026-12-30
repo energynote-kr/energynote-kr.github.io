@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t">
+  <title id="t">흉부 엑스레이 1회 유효선량(PA 1장 0.02mSv, 미국 안내 0.1mSv)을 치과 파노라마(0.01~0.025mSv), 저선량 폐 CT, 한국 자연방사선 1년, 흉부 CT와 로그 눈금으로 비교하고, 2027년부터 국가 일반건강검진 흉부방사선 검사 대상이 만 20세 이상에서 만 50세 이상(20~49세는 고위험 직업군 70개 직종)으로 바뀌는 것을 보여 주는 그림</title>
+  <rect x="0" y="0" width="720" height="520" fill="#f8faf9"/>
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" fill="#1f2937">
+    <text x="24" y="34" font-size="19" font-weight="700">흉부 엑스레이 방사선량, 다른 검사와 비교하면</text>
+    <text x="24" y="56" font-size="13" fill="#6b7280">성인 1회 유효선량(mSv) · 가로축은 로그 눈금(한 칸마다 10배, 막대 시작점 0.001은 임의)</text>
+
+    <!-- grid -->
+    <g stroke="#d1d5db" stroke-width="1">
+      <line x1="240" y1="68" x2="240" y2="326"/>
+      <line x1="320" y1="68" x2="320" y2="326" stroke-dasharray="3 3"/>
+      <line x1="400" y1="68" x2="400" y2="326" stroke-dasharray="3 3"/>
+      <line x1="480" y1="68" x2="480" y2="326" stroke-dasharray="3 3"/>
+      <line x1="560" y1="68" x2="560" y2="326" stroke-dasharray="3 3"/>
+    </g>
+    <line x1="240" y1="326" x2="560" y2="326" stroke="#6b7280" stroke-width="1.2"/>
+    <g font-size="12" fill="#6b7280" text-anchor="middle">
+      <text x="240" y="342">0.001</text>
+      <text x="320" y="342">0.01</text>
+      <text x="400" y="342">0.1</text>
+      <text x="480" y="342">1</text>
+      <text x="560" y="342">10</text>
+    </g>
+
+    <!-- row 1: dental panoramic 0.01 -->
+    <text x="230" y="84" font-size="14" text-anchor="end">치과 파노라마</text>
+    <text x="230" y="98" font-size="12" text-anchor="end" fill="#6b7280">영국 0.01 · 미국 0.025</text>
+    <rect x="240" y="74" width="80" height="22" fill="#6b7280"/>
+    <rect x="320" y="74" width="32" height="22" fill="#6b7280" opacity="0.45"/>
+    <text x="360" y="90" font-size="13">0.01~0.025</text>
+
+    <!-- row 2: chest PA 0.02 -->
+    <text x="230" y="128" font-size="14" text-anchor="end" font-weight="700">흉부 X선 PA 1장</text>
+    <text x="230" y="142" font-size="12" text-anchor="end" fill="#6b7280">영국 정부 안내</text>
+    <rect x="240" y="118" width="104" height="22" fill="#f5a623"/>
+    <text x="352" y="134" font-size="13" font-weight="700">0.02</text>
+
+    <!-- row 3: chest x-ray 0.1 -->
+    <text x="230" y="172" font-size="14" text-anchor="end" font-weight="700">흉부 X선</text>
+    <text x="230" y="186" font-size="12" text-anchor="end" fill="#6b7280">미국 RadiologyInfo</text>
+    <rect x="240" y="162" width="160" height="22" fill="#f5a623"/>
+    <text x="408" y="178" font-size="13" font-weight="700">0.1</text>
+
+    <!-- row 4: low-dose lung CT 1.5 -->
+    <text x="230" y="216" font-size="14" text-anchor="end">저선량 폐 CT</text>
+    <text x="230" y="230" font-size="12" text-anchor="end" fill="#6b7280">폐암 검진용</text>
+    <rect x="240" y="206" width="254" height="22" fill="#6b7280"/>
+    <text x="502" y="222" font-size="13">1.5</text>
+
+    <!-- row 5: Korea natural 3.08 -->
+    <text x="230" y="260" font-size="14" text-anchor="end">한국 자연방사선 1년</text>
+    <text x="230" y="274" font-size="12" text-anchor="end" fill="#6b7280">식약처 안내 3.08</text>
+    <rect x="240" y="250" width="279" height="22" fill="#0b6e4f"/>
+    <text x="527" y="266" font-size="13">약 3</text>
+
+    <!-- row 6: chest CT 6.1~8 -->
+    <text x="230" y="304" font-size="14" text-anchor="end">흉부 CT</text>
+    <text x="230" y="318" font-size="12" text-anchor="end" fill="#6b7280">미국 6.1 · 영국 8</text>
+    <rect x="240" y="294" width="303" height="22" fill="#6b7280"/>
+    <rect x="543" y="294" width="9" height="22" fill="#6b7280" opacity="0.45"/>
+    <text x="560" y="310" font-size="13">6.1~8</text>
+
+    <!-- lower panel: 2026 vs 2027 -->
+    <rect x="24" y="362" width="320" height="78" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+    <text x="40" y="388" font-size="15" font-weight="700">2026년까지 일반검진</text>
+    <text x="40" y="412" font-size="14">흉부방사선 검사:</text>
+    <text x="40" y="430" font-size="14">만 20세 이상 대상자 모두</text>
+
+    <text x="360" y="406" font-size="20" fill="#6b7280" text-anchor="middle">→</text>
+
+    <rect x="376" y="362" width="320" height="78" rx="8" fill="#0b6e4f"/>
+    <text x="392" y="388" font-size="15" font-weight="700" style="fill:#fff">2027년부터(시행 예정)</text>
+    <text x="392" y="412" font-size="14" style="fill:#fff">만 50세 이상</text>
+    <text x="392" y="430" font-size="13" style="fill:#fff">20~49세는 고위험 직업군 70개 직종만</text>
+
+    <text x="24" y="464" font-size="13">50세 기준은 방사선량이 아니라 결핵 발견율·비용 대비 효과를 따져 정했습니다.</text>
+
+    <text x="24" y="485" font-size="10.5" fill="#6b7280">자료: 영국 정부 Patient dose information(2026.9.28 갱신), RadiologyInfo(ACR·RSNA, 2025.4 검토),</text>
+    <text x="24" y="499" font-size="10.5" fill="#6b7280">식품의약품안전처 생활주변방사능 안내(연 3.08mSv), 보건복지부 보도자료(2025.12.31)</text>
+    <text x="24" y="513" font-size="10.5" fill="#6b7280">범위가 있는 막대는 낮은 값까지 진하게, 높은 값까지 연하게 표시. 수치 기준일 2026-12-30.</text>
+  </g>
+</svg>
