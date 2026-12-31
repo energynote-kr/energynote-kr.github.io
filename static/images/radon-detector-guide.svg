@@ -63,7 +63,7 @@
     <circle cx="638" cy="368" r="20" fill="#0b6e4f"/>
     <text x="638" y="373" style="fill:#fff" font-weight="700">5</text>
     <text x="638" y="404">결과서 수령</text>
-    <text x="638" y="418" font-size="10.3" fill="#6b7280">(이듬해 상반기)</text>
+    <text x="638" y="418" font-size="10.3" fill="#6b7280">(이듬해 7~8월)</text>
   </g>
 
   <g stroke="#9fcbb8" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
