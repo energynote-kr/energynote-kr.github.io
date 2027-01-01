@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" role="img" aria-labelledby="t" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <title id="t">2026년 1~11월 우라늄 현물·장기계약 월말 가격과, 우라늄 값이 두 배일 때 원전 연료비 변화</title>
+  <rect x="0" y="0" width="720" height="512" fill="#f8faf9"/>
+
+  <text x="20" y="30" font-size="17" font-weight="800" fill="#1f2937">2026년 우라늄 가격과 원전 연료비</text>
+  <text x="20" y="50" font-size="12" fill="#6b7280">월말 가격, U3O8 1파운드당 달러 · 카메코가 UxC·TradeTech 값을 평균</text>
+  <text x="680" y="74" font-size="12" text-anchor="end" fill="#6b7280">세로축은 80달러에서 시작(0 아님)</text>
+
+  <!-- 눈금: y = 250 - 8*(가격-80), x = 70 + 52*(월-1) -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="52" y1="90" x2="680" y2="90"/>
+    <line x1="52" y1="130" x2="680" y2="130"/>
+    <line x1="52" y1="170" x2="680" y2="170"/>
+    <line x1="52" y1="210" x2="680" y2="210"/>
+  </g>
+  <line x1="52" y1="250" x2="680" y2="250" stroke="#6b7280" stroke-width="1"/>
+  <!-- 축 잘림 표시 -->
+  <path d="M52 250 l-5 4 l10 4 l-10 4 l5 4" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <g font-size="12" fill="#6b7280" text-anchor="end">
+    <text x="44" y="94">100</text>
+    <text x="44" y="134">95</text>
+    <text x="44" y="174">90</text>
+    <text x="44" y="214">85</text>
+    <text x="44" y="254">80</text>
+  </g>
+  <g font-size="12" fill="#6b7280" text-anchor="middle">
+    <text x="76" y="270">1월</text>
+    <text x="122" y="270">2월</text>
+    <text x="174" y="270">3월</text>
+    <text x="226" y="270">4월</text>
+    <text x="278" y="270">5월</text>
+    <text x="330" y="270">6월</text>
+    <text x="382" y="270">7월</text>
+    <text x="434" y="270">8월</text>
+    <text x="486" y="270">9월</text>
+    <text x="538" y="270">10월</text>
+    <text x="590" y="270">11월</text>
+    <text x="642" y="270">12월</text>
+    <text x="642" y="238">미확인</text>
+  </g>
+
+  <!-- 장기: 89.00 90.00 91.50 91.50 94.00 95.50 95.50 96.50 96.50 98.00 98.50 -->
+  <polyline points="70,178 122,170 174,158 226,158 278,138 330,126 382,126 434,118 486,118 538,106 590,102" fill="none" stroke="#0b6e4f" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 현물: 94.28 86.95 84.25 86.35 84.18 85.00 86.38 89.68 89.63 91.55 89.78 -->
+  <polyline points="70,135.8 122,194.4 174,216 226,199.2 278,216.6 330,210 382,199 434,172.6 486,173 538,157.6 590,171.8" fill="none" stroke="#f5a623" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#0b6e4f">
+    <circle cx="70" cy="178" r="4"/>
+    <circle cx="590" cy="102" r="4"/>
+  </g>
+  <g fill="#f5a623">
+    <circle cx="70" cy="135.8" r="4"/>
+    <circle cx="278" cy="216.6" r="4"/>
+    <circle cx="538" cy="157.6" r="4"/>
+    <circle cx="590" cy="171.8" r="4"/>
+  </g>
+  <text x="80" y="126" font-size="12" font-weight="700" fill="#1f2937">현물 94.28</text>
+  <text x="56" y="204" font-size="12" font-weight="700" fill="#0b6e4f">장기 89.00</text>
+  <text x="278" y="236" font-size="12" font-weight="700" text-anchor="middle" fill="#1f2937">84.18</text>
+  <text x="538" y="148" font-size="12" font-weight="700" text-anchor="middle" fill="#1f2937">91.55</text>
+  <text x="600" y="107" font-size="13" font-weight="700" fill="#0b6e4f">장기 98.50</text>
+  <text x="600" y="185" font-size="13" font-weight="700" fill="#1f2937">현물 89.78</text>
+
+  <!-- 아래 패널: 18px = 1원, x0 = 150 -->
+  <text x="20" y="306" font-size="15" font-weight="800" fill="#1f2937">우라늄 값이 두 배가 되면 연료비는? (원/kWh, 필자 계산)</text>
+  <g font-size="12" fill="#1f2937">
+    <rect x="20" y="321" width="12" height="12" fill="#f5a623"/>
+    <text x="38" y="332">우라늄</text>
+    <rect x="100" y="321" width="12" height="12" fill="#6b7280"/>
+    <text x="118" y="332">변환 1.9</text>
+    <rect x="190" y="321" width="12" height="12" fill="#0b6e4f"/>
+    <text x="208" y="332">농축 5.1</text>
+    <rect x="280" y="321" width="12" height="12" fill="#9ca3af"/>
+    <text x="298" y="332">성형 1.1</text>
+  </g>
+
+  <text x="20" y="369" font-size="13" font-weight="700" fill="#1f2937">11월 말 현물가</text>
+  <rect x="150" y="348" width="143.7" height="32" fill="#f5a623"/>
+  <rect x="293.7" y="348" width="33.9" height="32" fill="#6b7280"/>
+  <rect x="327.6" y="348" width="91.8" height="32" fill="#0b6e4f"/>
+  <rect x="419.4" y="348" width="20" height="32" fill="#9ca3af"/>
+  <text x="222" y="369" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2937">우라늄 8.0</text>
+  <text x="373.5" y="369" font-size="14" font-weight="700" text-anchor="middle" style="fill:#fff">5.1</text>
+  <text x="450" y="369" font-size="14" font-weight="700" fill="#1f2937">합계 약 16원</text>
+
+  <text x="20" y="413" font-size="13" font-weight="700" fill="#1f2937">우라늄만 두 배</text>
+  <rect x="150" y="392" width="287.4" height="32" fill="#f5a623"/>
+  <rect x="437.4" y="392" width="33.9" height="32" fill="#6b7280"/>
+  <rect x="471.3" y="392" width="91.8" height="32" fill="#0b6e4f"/>
+  <rect x="563.1" y="392" width="20" height="32" fill="#9ca3af"/>
+  <text x="293.7" y="413" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2937">우라늄 16.0</text>
+  <text x="517.2" y="413" font-size="14" font-weight="700" text-anchor="middle" style="fill:#fff">5.1</text>
+  <text x="593" y="413" font-size="14" font-weight="700" fill="#1f2937">합계 약 24원</text>
+
+  <g font-size="10.5" fill="#6b7280">
+    <text x="20" y="450">계산 가정: 농축도 4.5%, 꼬리농도 0.25%, 연소도 45,000MWd/tU, 열효율 약 33%, 1달러 1,335.8원(2026.12.28)</text>
+    <text x="20" y="466">변환 55달러/kgU, 농축 200달러/SWU, 성형 300달러/kgU(WNA, 2026년 11월) · 11월 말 현물가로 전량 새로 산다고 가정</text>
+    <text x="20" y="482">출처: Cameco 우라늄 가격 페이지(2026.11.30 기준), WNA 「Economics of Nuclear Power」(2026.12.22 갱신)</text>
+    <text x="20" y="498">12월 말 가격은 2027.1.1 현재 카메코 페이지에 올라오지 않음</text>
+  </g>
+</svg>
